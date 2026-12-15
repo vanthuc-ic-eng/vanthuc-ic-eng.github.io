@@ -1,4 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RV8bit | Engineering Study Report</title><link rel="stylesheet" href="review.css"><script src="review.js" defer></script></head><body><a class="skip" href="#overview">Skip to report</a><header class="topbar"><a class="brand" href="../../index.html#projects"><strong>Van Thuc Nguyen</strong><small>Digital IC / ASIC · Hardware Research</small></a><div class="breadcrumb">Projects / RV8bit <span> / Academic study</span></div><div class="tools"><button id="toggle-sidebar" type="button" aria-expanded="true" aria-controls="sidebar">☰ Contents</button><label class="image-size">Figures <select id="figure-size"><option value="compact">Compact</option><option selected value="standard">Standard</option><option value="large">Large</option></select></label><button id="print" type="button">Print</button></div></header><div class="shell" id="shell"><aside id="sidebar" class="sidebar"><div class="sidebar-title"><span>PROJECT CONTENTS</span><button id="close-sidebar" type="button" aria-label="Collapse sidebar">«</button></div><input type="search" id="toc-search" placeholder="Find a section…" aria-label="Search contents"><div class="toc-tools"><button id="expand-all">Expand all</button><button id="collapse-all">Collapse all</button></div><nav id="toc" aria-label="Report contents"></nav><div class="sidebar-foot">RV8bit / Core-only prototype<br>Selected implementation: v0.2.7</div></aside><main id="content"><section id="overview" class="hero"><div class="eyebrow">ACADEMIC PROJECT / DIGITAL IC DESIGN / 2026</div><h1>RV8bit — 8-bit processor design</h1><p class="subtitle">From handwritten microarchitecture to a verified standard-cell implementation.</p><p class="lead">A study of a custom instruction set, multicycle control, two-stage execution, functional verification and the SKY130A RTL-to-GDSII flow.</p><div class="tags"><span>SystemVerilog</span><span>SKY130A HD · 130 nm</span><span>Yosys</span><span>OpenLane 2.3.10</span><span>OpenROAD / OpenSTA</span><span>KLayout / GTKWave</span></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RV8bit | Engineering Study Report</title><link rel="stylesheet" href="review.css"><script src="review.js" defer></script><style id="rv8bit-3d-styles">
+/* Scoped styles: keep the existing report layout and image viewer unchanged. */
+.rv8bit-3d { margin: 1rem 0 1.4rem; border: 1px solid #d6dad4; border-radius: 8px; background: #fff; overflow: hidden; }
+.rv8bit-3d-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:9px; padding:12px 14px; border-bottom:1px solid #d6dad4; }
+.rv8bit-3d-toolbar a, .rv8bit-3d-toolbar button { display:inline-flex; align-items:center; justify-content:center; font:inherit; font-size:.88rem; line-height:1.35; padding:9px 13px; border:1px solid #d6dad4; border-radius:5px; background:#fff; color:#252b26; text-decoration:none; cursor:pointer; }
+.rv8bit-3d-toolbar button { background:#263e32; color:white; border-color:#263e32; }
+.rv8bit-3d-toolbar a:hover { background:#edf1eb; }
+.rv8bit-3d-toolbar button:hover { background:#385345; }
+.rv8bit-3d-toolbar :focus-visible { outline:3px solid #718c7b; outline-offset:2px; }
+.rv8bit-3d-stage { position:relative; background:#202020; height:clamp(360px,66vh,760px); }
+.rv8bit-3d-stage iframe { display:block; width:100%; height:100%; border:0; background:#202020; }
+.rv8bit-3d-stage [hidden] { display:none !important; }
+.rv8bit-3d-poster { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:20px; box-sizing:border-box; color:white; text-align:center; }
+.rv8bit-3d-poster img { display:block; width:auto; max-width:100%; height:auto; max-height:72%; object-fit:contain; }
+.rv8bit-3d-poster small { color:#dedede; }
+.rv8bit-3d-caption { padding:12px 14px; font-size:.88rem; line-height:1.55; color:#555f57; }
+.rv8bit-3d-caption p { margin:0 0 5px; }
+.rv8bit-3d-caption p:last-child { margin-bottom:0; }
+#rv8bit-3d-status { margin:0; }
+@media(max-width:650px) { .rv8bit-3d-stage { height:420px; } .rv8bit-3d-toolbar a,.rv8bit-3d-toolbar button { font-size:.82rem; padding:8px 10px; } }
+@media print { .rv8bit-3d-toolbar,.rv8bit-3d-stage iframe,#rv8bit-3d-status { display:none !important; } .rv8bit-3d-stage { height:auto; background:white; } .rv8bit-3d-stage .rv8bit-3d-poster { display:flex !important; color:#333; padding:6px; } .rv8bit-3d-poster small { color:#555; } .rv8bit-3d-poster img { max-height:280px; } }
+</style></head><body><a class="skip" href="#overview">Skip to report</a><header class="topbar"><a class="brand" href="../../index.html#projects"><strong>Van Thuc Nguyen</strong><small>Digital IC / ASIC · Hardware Research</small></a><div class="breadcrumb">Projects / RV8bit <span> / Academic study</span></div><div class="tools"><button id="toggle-sidebar" type="button" aria-expanded="true" aria-controls="sidebar">☰ Contents</button><label class="image-size">Figures <select id="figure-size"><option value="compact">Compact</option><option selected value="standard">Standard</option><option value="large">Large</option></select></label><button id="print" type="button">Print</button></div></header><div class="shell" id="shell"><aside id="sidebar" class="sidebar"><div class="sidebar-title"><span>PROJECT CONTENTS</span><button id="close-sidebar" type="button" aria-label="Collapse sidebar">«</button></div><input type="search" id="toc-search" placeholder="Find a section…" aria-label="Search contents"><div class="toc-tools"><button id="expand-all">Expand all</button><button id="collapse-all">Collapse all</button></div><nav id="toc" aria-label="Report contents"></nav><div class="sidebar-foot">RV8bit / Core-only prototype<br>Selected implementation: v0.2.7</div></aside><main id="content"><section id="overview" class="hero"><div class="eyebrow">ACADEMIC PROJECT / DIGITAL IC DESIGN / 2026</div><h1>RV8bit — 8-bit processor design</h1><p class="subtitle">From handwritten microarchitecture to a verified standard-cell implementation.</p><p class="lead">A study of a custom instruction set, multicycle control, two-stage execution, functional verification and the SKY130A RTL-to-GDSII flow.</p><div class="tags"><span>SystemVerilog</span><span>SKY130A HD · 130 nm</span><span>Yosys</span><span>OpenLane 2.3.10</span><span>OpenROAD / OpenSTA</span><span>KLayout / GTKWave</span></div>
 <div class="stat-grid"><div class="stat"><span>Selected core</span><strong>v0.2.7</strong><small>Two-stage fetch / execute</small></div><div class="stat"><span>Validated clock</span><strong>100 MHz</strong><small>Extracted timing replay</small></div><div class="stat"><span>Routed cell area</span><strong>8,141.56 µm²</strong><small>Core only</small></div><div class="stat"><span>Physical checks</span><strong>0 errors</strong><small>Configured local DRC / LVS</small></div></div>
 <div class="hero-grid"><div>
 <div class="flow"><span class="flow-node">Idea &amp; ISA</span><span class="arrow">→</span><span class="flow-node">Baseline RTL</span><span class="arrow">→</span><span class="flow-node">Selected pipeline</span><span class="arrow">→</span><span class="flow-node">RTL-to-GDSII</span><span class="arrow">→</span><span class="flow-node">STA &amp; PPA</span></div>
@@ -134,6 +155,63 @@
 <div><span>0</span><div class="column" style="height:2.00px"></div><small>Iter 5</small></div>
 </div></div>
 <p class="source">Source: web/evidence/final-metrics.json; OpenROAD and KLayout captures supplied by the author.</p>
+
+<h3 id="interactive-layout">Interactive 3D layout</h3>
+<p>Explore the selected RV8bit v0.2.7 routed core in three dimensions, including standard cells, process layers and interconnect geometry.</p>
+<div class="rv8bit-3d">
+  <div class="rv8bit-3d-toolbar">
+    <button type="button" id="rv8bit-3d-load" aria-controls="rv8bit-3d-frame" aria-expanded="false">Load interactive 3D viewer</button>
+    <a id="rv8bit-3d-external" href="https://gds-viewer.tinytapeout.com/?model=https%3A%2F%2Fvanthuc-ic-eng.github.io%2Fpublic%2Frv8bit-report%2Fmodels%2Friscv_mini.gds&amp;process=SKY130" target="_blank" rel="noopener noreferrer">Open in new tab &#8599;</a>
+    <a href="models/riscv_mini.gds" download="riscv_mini.gds">Download GDSII</a>
+  </div>
+  <div class="rv8bit-3d-stage">
+    <div class="rv8bit-3d-poster" id="rv8bit-3d-poster">
+      <img src="images/routing.webp" alt="Two-dimensional OpenROAD view of the routed RV8bit core" loading="lazy" decoding="async">
+      <small>Routed layout preview. Select Load interactive 3D viewer to explore the GDSII model.</small>
+    </div>
+    <iframe id="rv8bit-3d-frame" title="RV8bit v0.2.7 interactive GDSII layout" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer" hidden></iframe>
+  </div>
+  <div class="rv8bit-3d-caption">
+    <p><strong>RV8bit v0.2.7</strong> &middot; SKY130A HD &middot; Post-route GDSII &middot; Core-only prototype</p>
+    <p>Drag to orbit, scroll to zoom, and use the Layers panel to toggle individual process layers. Layer heights are visualization parameters, not measured silicon dimensions.</p>
+    <p>Interactive visualization powered by <a href="https://gds-viewer.tinytapeout.com/" target="_blank" rel="noopener noreferrer">Tiny Tapeout GDS Viewer</a>. If embedding is unavailable, use Open in new tab.</p>
+    <p id="rv8bit-3d-status" role="status" aria-live="polite">The viewer loads on demand.</p>
+    <noscript><p>JavaScript is disabled. Use Open in new tab to view the published model.</p></noscript>
+  </div>
+</div>
+<script id="rv8bit-3d-init">
+(function () {
+  "use strict";
+  const frame = document.getElementById("rv8bit-3d-frame");
+  const button = document.getElementById("rv8bit-3d-load");
+  const poster = document.getElementById("rv8bit-3d-poster");
+  const external = document.getElementById("rv8bit-3d-external");
+  const status = document.getElementById("rv8bit-3d-status");
+  const local = !/^https?:$/.test(location.protocol) ||
+    /^(localhost|127(?:\.\d{1,3}){3}|\[::1\]|0\.0\.0\.0)$/i.test(location.hostname);
+  // The third-party viewer cannot reliably fetch a local/private-network URL.
+  // On the deployed website, resolve the GDS path relative to this report.
+  const model = local
+    ? 'https://vanthuc-ic-eng.github.io/public/rv8bit-report/models/riscv_mini.gds'
+    : new URL("models/riscv_mini.gds", location.href).href;
+  const viewer = new URL("https://gds-viewer.tinytapeout.com/");
+  viewer.searchParams.set("model", model);
+  viewer.searchParams.set("process", "SKY130");
+  external.href = viewer.href;
+  if (local) {
+    status.textContent = "Local preview uses the published GitHub Pages GDSII model. Publish the model before loading the viewer.";
+  }
+  button.addEventListener("click", function () {
+    frame.src = viewer.href;
+    frame.hidden = false;
+    poster.hidden = true;
+    button.textContent = "Reload 3D viewer";
+    button.setAttribute("aria-expanded", "true");
+    status.textContent = "The external viewer is loading the GDSII model. If the model does not appear, use Open in new tab.";
+  });
+}());
+</script>
+
 </section>
 <section class="chapter" id="postlayout"><h2>09 / Post-layout verification</h2><p class="lead">Simulation of the routed netlist and extracted-delay evidence.</p>
 <h3 id="sdf">SDF simulation</h3>
