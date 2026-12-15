@@ -1,0 +1,121 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(248, 247, 243, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-container {
+    width: 92%;
+    max-width: 1600px;
+    min-height: var(--header-height);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    line-height: 1.25;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+}
+
+.brand-description {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+}
+
+.navigation > a {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: #555555;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.navigation > a:hover,
+.navigation > a.active {
+    color: #111111;
+}
+
+.navigation > a.active:not(.resume-button) {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.navigation .resume-button {
+    color: #ffffff;
+    background: #111111;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-left: 8px;
+}
+
+.navigation .resume-button:hover {
+    background: #333333;
+    color: #ffffff;
+}
+
+@media (max-width: 1200px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: var(--background);
+        border-bottom: 1px solid var(--border);
+        padding: 15px 5% 25px;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+     .navigation.is-open {
+        display: flex;
+    }
+
+    .navigation > a {
+        padding: 12px 0;
+    }
+
+    .navigation .resume-button {
+        margin-top: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .brand-description {
+        font-size: 10px;
+    }
+}

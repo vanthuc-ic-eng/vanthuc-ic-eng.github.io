@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1050" viewBox="0 0 1800 1050" role="img"><title>RV8bit v0.2.7 controller state transitions</title><desc>Actual reachable controller states derived from valid_q and mem_pending_q; no fictitious multicycle FSM states.</desc><defs><marker id="ad" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#17212a"/></marker><marker id="ac" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#145b98"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="28" y="46" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#17212a">RV8bit v0.2.7 | Controller state transitions</text>
+<text x="30" y="79" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#52606a">State pair (valid_q, mem_pending_q) · transitions sampled on clk_i rising edge</text>
+<text x="1772" y="46" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="500" fill="#52606a">RTL c907231e · Sheet 2 / 2</text>
+<path d="M28 94 H1772" fill="none" stroke="#17212a" stroke-width="1" stroke-linejoin="round" stroke-linecap="square"/>
+<path d="M60 230 H250" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="reset" marker-end="url(#ac)"/>
+<text x="64" y="216" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">rst_ni = 0</text>
+<rect x="250" y="155" width="365" height="192" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="9"/>
+<text x="432.5" y="186" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17212a">FILL / BUBBLE</text>
+<text x="432.5" y="212" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="600" fill="#145b98">00</text>
+<text x="266" y="241" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">After reset release: capture IR/OldPC.</text>
+<text x="266" y="265" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">PC advances; no retirement.</text>
+<text x="266" y="289" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">Next valid slot is filled.</text>
+<rect x="730" y="155" width="365" height="192" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="9"/>
+<text x="912.5" y="186" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17212a">EXECUTE</text>
+<text x="912.5" y="212" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="600" fill="#145b98">10</text>
+<text x="746" y="241" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">Non-memory instruction retires.</text>
+<text x="746" y="265" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">Memory instruction captures MAR;</text>
+<text x="746" y="289" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">PC and IR hold for address cycle.</text>
+<rect x="1220" y="155" width="365" height="192" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="9"/>
+<text x="1402.5" y="186" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17212a">MEMORY ACCESS</text>
+<text x="1402.5" y="212" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="600" fill="#145b98">11</text>
+<text x="1236" y="241" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">LB: DMEM → destination RF.</text>
+<text x="1236" y="265" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">SB: RD2 → DMEM, write enable.</text>
+<text x="1236" y="289" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">Retire and capture next fetch.</text>
+<path d="M615 246 H730" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="fill_next" marker-end="url(#ad)"/>
+<text x="672" y="229" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#17212a">fill</text>
+<path d="M1095 246 H1220" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="memory_addr" marker-end="url(#ad)"/>
+<text x="1157" y="228" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#17212a">LB / SB</text>
+<path d="M1402 347 V405 H912 V347" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="memory_retire" marker-end="url(#ad)"/>
+<text x="1158" y="395" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#17212a">memory access retires</text>
+<path d="M912 155 V118 H432 V155" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="redirect" marker-end="url(#ad)"/>
+<text x="670" y="112" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#17212a">J or taken BEQ: redirect + invalidate</text>
+<path d="M790 347 V455 H1035 V347" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="execute_loop" marker-end="url(#ad)"/>
+<text x="912" y="479" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#17212a">ALU / ADDI / not-taken BEQ / reserved</text>
+<rect x="60" y="510" width="1680" height="450" fill="#ffffff" stroke="#c2cbd1" stroke-width="1.5" rx="4"/>
+<text x="85" y="548" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17212a">Exact RTL control equations</text>
+<text x="85" y="585" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">is_memory</text>
+<text x="85" y="605" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">op_load | op_store</text>
+<text x="85" y="632" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">mem_addr_write</text>
+<text x="85" y="652" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">valid_q &amp; is_memory &amp; !mem_pending_q</text>
+<text x="85" y="679" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">retire</text>
+<text x="85" y="699" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">valid_q &amp; (!is_memory | mem_pending_q)</text>
+<text x="85" y="726" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">redirect</text>
+<text x="85" y="746" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">retire &amp; (op_jump | (op_beq &amp; branch_equal))</text>
+<text x="85" y="773" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">valid_next</text>
+<text x="85" y="793" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">!redirect</text>
+<text x="85" y="820" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">mem_pending_next</text>
+<text x="85" y="840" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">mem_addr_write</text>
+<text x="925" y="585" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">ir_write = pc_write</text>
+<text x="925" y="605" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">!mem_addr_write</text>
+<text x="925" y="632" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">reg_write</text>
+<text x="925" y="652" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">retire &amp; (op_alu_r | op_alu_i | op_load)</text>
+<text x="925" y="679" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">mem_write</text>
+<text x="925" y="699" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">retire &amp; op_store</text>
+<text x="925" y="726" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">pc_src[1:0]</text>
+<text x="925" y="746" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">{redirect &amp; op_jump, !redirect}</text>
+<text x="925" y="773" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">alu_src_pc / alu_src_imm</text>
+<text x="925" y="793" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">op_beq / !op_alu_r</text>
+<text x="925" y="820" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#145b98">writeback_alu</text>
+<text x="925" y="840" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#17212a">op_alu_r | op_alu_i</text>
+<path d="M900 565 V875" fill="none" stroke="#17212a" stroke-width="1" stroke-linejoin="round" stroke-linecap="square"/>
+<text x="85" y="895" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#17212a">Reset from any state: valid_q = mem_pending_q = 0. In state 11, the held opcode is LB/SB; state 01 is unreachable.</text>
+<text x="85" y="922" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#52606a">On redirect, PC takes the target; IR/OldPC capture the wrong-path payload, discarded through valid_q = 0.</text>
+<text x="60" y="1004" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#52606a">State names are documentation aliases, not enum values in the RTL. Memory phase is a one-cycle address stall followed by access.</text>
+</svg>

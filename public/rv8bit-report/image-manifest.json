@@ -1,0 +1,331 @@
+{
+  "baseline-controller": {
+    "file": "images/baseline-controller-clean.webp",
+    "source": "ghostwriter_images/context/b5bb570b-42a8-502b-bc42-264bd53a66e1.webp",
+    "label": "Original controller block diagram",
+    "group": "Original design",
+    "description": "Cleaned presentation of the original handwritten controller block diagram.",
+    "width": 1280,
+    "height": 841
+  },
+  "baseline-fsm": {
+    "file": "images/baseline-fsm-clean.webp",
+    "source": "ghostwriter_images/context/58f6f0ea-2745-5843-8698-b9d782f98c2d.webp",
+    "label": "Original eleven-state FSM",
+    "group": "Original design",
+    "description": "Cleaned presentation of the original handwritten eleven-state FSM.",
+    "width": 1280,
+    "height": 865
+  },
+  "baseline-datapath": {
+    "file": "images/baseline-datapath.webp",
+    "source": "baseline-datapath-clean-landscape.png",
+    "label": "Original datapath sketch",
+    "group": "Original design",
+    "description": "Original drawing, rotated to landscape and cleaned without redrawing connections.",
+    "width": 1660,
+    "height": 986
+  },
+  "selected-datapath": {
+    "file": "images/selected-v027-datapath-paper.webp",
+    "source": "ghostwriter_images/context/4ddd9302-42e3-53d2-8467-2f7dfe913f40.webp",
+    "label": "v0.2.7 core microarchitecture (paper style)",
+    "group": "Selected architecture",
+    "description": "User-selected clean paper-style presentation of the selected v0.2.7 core."
+  },
+  "selected-controller": {
+    "file": "images/selected-v027-controller-paper.webp",
+    "source": "ghostwriter_images/context/a353278f-4cb8-5d9c-be34-1b775ecb56f0.webp",
+    "label": "v0.2.7 controller state transitions (paper style)",
+    "group": "Selected architecture",
+    "description": "User-selected clean paper-style presentation of the selected v0.2.7 control-state diagram and equations."
+  },
+  "selected-paper-datapath": {
+    "file": "images/selected-paper-datapath.webp",
+    "source": "rv8bit_core_microarchitecture_schematic.png",
+    "label": "Paper-style datapath study sketch",
+    "group": "Selected architecture",
+    "description": "User-selected stylistic redraw; not the authoritative wiring reference. Refer to the RTL-derived SVG for exact port connectivity.",
+    "width": 1586,
+    "height": 992
+  },
+  "selected-paper-fsm": {
+    "file": "images/selected-paper-fsm.webp",
+    "source": "hand_drawn_rv8bit_controller_fsm_diagram.png",
+    "label": "Paper-style controller study sketch",
+    "group": "Selected architecture",
+    "description": "User-selected stylistic redraw of state transitions; refer to RTL-derived state diagram and control table.",
+    "width": 1586,
+    "height": 992
+  },
+  "baseline-wave": {
+    "file": "images/baseline-wave.webp",
+    "source": "Screenshot from 2026-12-15 12-53-30.png",
+    "label": "Original RTL simulation waveform",
+    "group": "Original baseline",
+    "description": "Captured RTL waveform; signal sequence for discussion.",
+    "width": 1632,
+    "height": 389
+  },
+  "baseline-regression": {
+    "file": "images/baseline-regression.webp",
+    "source": "Screenshot from 2026-12-15 13-10-04.png",
+    "label": "Original memory roundtrip",
+    "group": "Original baseline",
+    "description": "Five retired instructions in 22 reported cycles.",
+    "width": 629,
+    "height": 247
+  },
+  "baseline-synthesis": {
+    "file": "images/baseline-synthesis.webp",
+    "source": "Screenshot from 2026-12-15 12-55-47.png",
+    "label": "Original synthesis statistics",
+    "group": "Original baseline",
+    "description": "Mapped-cell statistics; synthesis area is distinct from routed area.",
+    "width": 574,
+    "height": 983
+  },
+  "baseline-sta": {
+    "file": "images/baseline-sta.webp",
+    "source": "Screenshot from 2026-12-15 12-37-25.png",
+    "label": "Original nine-corner STA summary",
+    "group": "Original baseline",
+    "description": "10 ns target; setup violations remain at slow corners.",
+    "width": 1371,
+    "height": 366
+  },
+  "baseline-setup": {
+    "file": "images/baseline-setup.webp",
+    "source": "Screenshot from 2026-12-15 12-59-35.png",
+    "label": "Original setup-path report — part 1",
+    "group": "Original baseline",
+    "description": "OpenSTA path evidence; consult source report for exact full path.",
+    "width": 643,
+    "height": 965
+  },
+  "baseline-setup2": {
+    "file": "images/baseline-setup2.webp",
+    "source": "Screenshot from 2026-12-15 12-59-43.png",
+    "label": "Original setup-path report — continuation",
+    "group": "Original baseline",
+    "description": "Continuation of original setup-path screenshot.",
+    "width": 643,
+    "height": 965
+  },
+  "baseline-hold": {
+    "file": "images/baseline-hold.webp",
+    "source": "Screenshot from 2026-12-15 13-00-47.png",
+    "label": "Original hold-path report",
+    "group": "Original baseline",
+    "description": "OpenSTA min-delay path evidence.",
+    "width": 784,
+    "height": 841
+  },
+  "baseline-power": {
+    "file": "images/baseline-power.webp",
+    "source": "Screenshot from 2026-12-15 13-04-36.png",
+    "label": "Original nominal power report",
+    "group": "Original baseline",
+    "description": "Default-activity report, not comparable with workload-annotated final power.",
+    "width": 770,
+    "height": 424
+  },
+  "regression-suite": {
+    "file": "images/regression-suite.webp",
+    "source": "Screenshot from 2026-12-15 12-54-28.png",
+    "label": "RTL regression run",
+    "group": "Verification",
+    "description": "15 PASS, 0 FAIL in the captured run; separate from the historical 10-case baseline.",
+    "width": 340,
+    "height": 335
+  },
+  "alu-exhaustive": {
+    "file": "images/alu-exhaustive.webp",
+    "source": "Screenshot from 2026-12-15 13-09-17.png",
+    "label": "Exhaustive ALU verification",
+    "group": "Verification",
+    "description": "524,288 operand/control combinations.",
+    "width": 726,
+    "height": 107
+  },
+  "final-regression": {
+    "file": "images/final-regression.webp",
+    "source": "Screenshot from 2026-12-15 13-16-39.png",
+    "label": "Selected memory roundtrip",
+    "group": "Verification",
+    "description": "Five retired instructions in nine reported cycles.",
+    "width": 629,
+    "height": 247
+  },
+  "final-synthesis": {
+    "file": "images/final-synthesis.webp",
+    "source": "Screenshot from 2026-12-15 13-17-14.png",
+    "label": "Selected synthesis statistics",
+    "group": "Synthesis",
+    "description": "Yosys mapped cells and sequential area.",
+    "width": 736,
+    "height": 889
+  },
+  "final-synth-check": {
+    "file": "images/final-synth-check.webp",
+    "source": "Screenshot from 2026-12-15 13-17-40.png",
+    "label": "Mapped netlist check",
+    "group": "Synthesis",
+    "description": "Yosys CHECK reports zero problems.",
+    "width": 736,
+    "height": 170
+  },
+  "placement": {
+    "file": "images/placement.webp",
+    "source": "Screenshot from 2026-12-15 13-27-11.png",
+    "label": "Standard-cell placement view",
+    "group": "Physical implementation",
+    "description": "Selected routed ODB with signal wiring hidden; not a saved pre-routing placement snapshot.",
+    "width": 1408,
+    "height": 804
+  },
+  "pdn": {
+    "file": "images/pdn.webp",
+    "source": "Screenshot from 2026-12-15 13-32-15.png",
+    "label": "Power distribution network",
+    "group": "Physical implementation",
+    "description": "Power and ground visible; signal and clock nets disabled.",
+    "width": 1408,
+    "height": 804
+  },
+  "routing": {
+    "file": "images/routing.webp",
+    "source": "Screenshot from 2026-12-15 13-26-22.png",
+    "label": "Detailed routing",
+    "group": "Physical implementation",
+    "description": "Selected routed OpenROAD database, with metal layers and I/O pins.",
+    "width": 1408,
+    "height": 804
+  },
+  "metal-detail": {
+    "file": "images/metal-detail.webp",
+    "source": "Screenshot from 2026-12-15 13-33-17.png",
+    "label": "Local routing detail",
+    "group": "Physical implementation",
+    "description": "Zoomed view of metal and via connections.",
+    "width": 1408,
+    "height": 804
+  },
+  "density": {
+    "file": "images/density.webp",
+    "source": "Screenshot from 2026-12-15 13-35-04.png",
+    "label": "Placement density heatmap",
+    "group": "Physical implementation",
+    "description": "Heatmap of selected routed database.",
+    "width": 1408,
+    "height": 804
+  },
+  "congestion": {
+    "file": "images/congestion.webp",
+    "source": "Screenshot from 2026-12-15 13-35-32.png",
+    "label": "Routing congestion heatmap",
+    "group": "Physical implementation",
+    "description": "Selected database congestion visualization; colors alone do not establish a numerical overflow result.",
+    "width": 1408,
+    "height": 804
+  },
+  "clock-tree": {
+    "file": "images/clock-tree.webp",
+    "source": "Screenshot from 2026-12-15 13-53-24.webp",
+    "label": "Propagated clock tree",
+    "group": "Physical implementation",
+    "description": "OpenROAD Clock Tree Viewer for clk_i.",
+    "width": 1920,
+    "height": 976
+  },
+  "setup-gui-115": {
+    "file": "images/setup-gui-115.webp",
+    "source": "Screenshot from 2026-12-15 13-43-10.png",
+    "label": "Worst setup path at 11.5 ns",
+    "group": "Static timing",
+    "description": "OpenROAD selected timing path; displayed slack +1.675 ns.",
+    "width": 1920,
+    "height": 956
+  },
+  "setup-gui-100": {
+    "file": "images/setup-gui-100.webp",
+    "source": "Screenshot from 2026-12-15 13-44-09.png",
+    "label": "Setup path at 100 MHz",
+    "group": "Static timing",
+    "description": "GUI clock-period replay view, +0.175 ns; archived replay report is the acceptance evidence.",
+    "width": 1920,
+    "height": 956
+  },
+  "final-sta": {
+    "file": "images/final-sta.webp",
+    "source": "Screenshot from 2026-12-15 13-53-56.webp",
+    "label": "Final nine-corner timing summary",
+    "group": "Static timing",
+    "description": "11.5 ns primary flow target, all nine corners clean.",
+    "width": 1376,
+    "height": 349
+  },
+  "power-alu": {
+    "file": "images/power-alu.webp",
+    "source": "Screenshot from 2026-12-15 13-54-37.webp",
+    "label": "ALU workload power",
+    "group": "PPA",
+    "description": "Activity-annotated report, nominal TT; 2,489 pins annotated, zero unannotated.",
+    "width": 869,
+    "height": 379
+  },
+  "power-memory": {
+    "file": "images/power-memory.webp",
+    "source": "Screenshot from 2026-12-15 13-54-51.webp",
+    "label": "Memory workload power",
+    "group": "PPA",
+    "description": "Activity-annotated report, nominal TT; 2,489 pins annotated, zero unannotated.",
+    "width": 869,
+    "height": 379
+  },
+  "sdf-detail": {
+    "file": "images/sdf-detail.webp",
+    "source": "Screenshot from 2026-12-15 14-04-29.webp",
+    "label": "Post-layout SDF waveform — detail",
+    "group": "Verification",
+    "description": "Eight core-interface signals, close view of memory transactions.",
+    "width": 1920,
+    "height": 600
+  },
+  "sdf-overview": {
+    "file": "images/sdf-overview.webp",
+    "source": "Screenshot from 2026-12-15 14-04-06.webp",
+    "label": "Post-layout SDF waveform — sequence",
+    "group": "Verification",
+    "description": "Longer time window showing repeated memory transactions.",
+    "width": 1920,
+    "height": 600
+  },
+  "routing-metrics": {
+    "file": "images/routing-metrics.webp",
+    "source": "Screenshot from 2026-12-15 14-06-00.webp",
+    "label": "Routing and antenna checks",
+    "group": "Physical verification",
+    "description": "Original metrics screenshot; final route DRC reaches zero.",
+    "width": 823,
+    "height": 794
+  },
+  "physical-checks": {
+    "file": "images/physical-checks.webp",
+    "source": "image(20261215-070852).webp",
+    "label": "DRC, LVS and static IR-drop metrics",
+    "group": "Physical verification",
+    "description": "Magic/KLayout DRC and Netgen LVS counters; nominal static power-grid estimates.",
+    "width": 823,
+    "height": 794
+  },
+  "klayout-gds": {
+    "file": "images/klayout-gds.webp",
+    "source": "Screenshot from 2026-12-15 12-42-54.png",
+    "label": "KLayout GDSII inspection",
+    "group": "Physical implementation",
+    "description": "Supplied KLayout capture. Exact run is not visible in the screenshot; shown only as a layout inspection view, not used for version-specific metrics.",
+    "width": 1491,
+    "height": 1012
+  }
+}

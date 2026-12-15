@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1330" viewBox="0 0 2400 1330" role="img"><title>RV8bit v0.2.7 datapath</title><desc>RTL-derived two-stage core. Memory outside the core. Independent named control nets, black data nets, blue control nets.</desc><defs><marker id="ad" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#17212a"/></marker><marker id="ac" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#145b98"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="28" y="46" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#17212a">RV8bit v0.2.7 | Core microarchitecture</text>
+<text x="30" y="79" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#52606a">Two-stage fetch / execute · 8-bit data and byte addresses · 16-bit instruction · Harvard memory interface</text>
+<text x="2372" y="46" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="500" fill="#52606a">RTL c907231e · Sheet 1 / 2</text>
+<path d="M28 94 H2372" fill="none" stroke="#17212a" stroke-width="1" stroke-linejoin="round" stroke-linecap="square"/>
+<rect x="250" y="120" width="1790" height="1130" fill="none" stroke="#c2cbd1" stroke-width="1.6" rx="4" stroke-dasharray="10 7"/>
+<text x="2025" y="143" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#52606a">riscv_mini  |  ASIC core boundary</text>
+<rect x="300" y="180" width="1690" height="150" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="3"/>
+<text x="1145" y="213" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17212a">Controller</text>
+<text x="1145" y="242" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#52606a">Opcode decode · valid_q / mem_pending_q · stall, retire and redirect logic</text>
+<text x="1145" y="270" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#52606a">No encoded 11-state FSM; see Sheet 2 for actual control-state transitions.</text>
+<rect x="350" y="142.0" width="160" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="430.0" y="159" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#145b98">clk_i</text>
+<path d="M430 166 V180" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i" marker-end="url(#ac)"/>
+<rect x="580" y="142.0" width="160" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="660.0" y="159" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#145b98">rst_ni</text>
+<path d="M660 166 V180" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rst_ni" marker-end="url(#ac)"/>
+<rect x="1100" y="142.0" width="160" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1180.0" y="159" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#145b98">op[3:0]</text>
+<path d="M1180 166 V180" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="op[3:0]" marker-end="url(#ac)"/>
+<rect x="1540" y="142.0" width="160" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1620.0" y="159" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#145b98">branch_equal</text>
+<path d="M1620 166 V180" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="branch_equal" marker-end="url(#ac)"/>
+<path d="M374 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_write" marker-end="url(#ac)"/>
+<rect x="303" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="374.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">pc_write</text>
+<path d="M528 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="ir_write" marker-end="url(#ac)"/>
+<rect x="457" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="528.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">ir_write</text>
+<path d="M682 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="reg_write" marker-end="url(#ac)"/>
+<rect x="611" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="682.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">reg_write</text>
+<path d="M836 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="mem_addr_write" marker-end="url(#ac)"/>
+<rect x="765" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="836.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">mem_addr_write</text>
+<path d="M990 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="imm_src[1:0]" marker-end="url(#ac)"/>
+<rect x="919" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="990.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">imm_src[1:0]</text>
+<path d="M1144 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_src_pc" marker-end="url(#ac)"/>
+<rect x="1073" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1144.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">alu_src_pc</text>
+<path d="M1298 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_src_imm" marker-end="url(#ac)"/>
+<rect x="1227" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1298.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">alu_src_imm</text>
+<path d="M1452 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_src[1:0]" marker-end="url(#ac)"/>
+<rect x="1381" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1452.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">pc_src[1:0]</text>
+<path d="M1606 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="writeback_alu" marker-end="url(#ac)"/>
+<rect x="1535" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1606.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">writeback_alu</text>
+<path d="M1760 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_ctrl[2:0]" marker-end="url(#ac)"/>
+<rect x="1689" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1760.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">alu_ctrl[2:0]</text>
+<path d="M1914 330 V352" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="dmem_we_o" marker-end="url(#ac)"/>
+<rect x="1843" y="353.0" width="142" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1914.0" y="370" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.4" font-weight="500" fill="#145b98">dmem_we_o</text>
+<text x="1145" y="403" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#145b98">Independent control nets: matching blue labels denote the same signal, not a shared electrical bus.</text>
+<text x="320" y="426" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#52606a">FETCH</text>
+<text x="690" y="426" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#52606a">EXECUTE SLOT</text>
+<text x="1040" y="426" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#52606a">DECODE / EXECUTE</text>
+<text x="1830" y="426" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#52606a">MEMORY / WB</text>
+<path d="M480 550 H540 V455 H230 V555 H215" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_q" marker-end="url(#ad)"/>
+<path d="M540 515 H690" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_q" marker-end="url(#ad)"/>
+<circle cx="540" cy="515" r="4" fill="#17212a"/>
+<path d="M540 550 V775 H310 V830 H330" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_q" marker-end="url(#ad)"/>
+<circle cx="540" cy="550" r="4" fill="#17212a"/>
+<text x="267" y="449" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#17212a">imem_addr_o [7:0]</text>
+<text x="548" y="507" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#17212a">pc_q / 8</text>
+<path d="M215 650 H690" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="imem_rdata_i" marker-end="url(#ad)"/>
+<text x="370" y="674" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="500" fill="#17212a">imem_rdata_i [15:0]</text>
+<path d="M860 630 H930" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="op[3:0]" marker-end="url(#ac)"/>
+<rect x="930" y="618.0" width="95" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="977.5" y="635" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#145b98">op[3:0]</text>
+<path d="M860 680 H1040" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rs1[2:0]" marker-end="url(#ad)"/>
+<text x="950" y="672" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#17212a">rs1[2:0]</text>
+<path d="M860 720 H1040" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rs2[2:0]" marker-end="url(#ad)"/>
+<text x="950" y="712" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#17212a">rs2[2:0]</text>
+<path d="M860 760 H1040" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd[2:0]" marker-end="url(#ad)"/>
+<text x="950" y="752" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#17212a">rd[2:0]</text>
+<path d="M860 800 H905 V960 H1040" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="instr_q[11:0]" marker-end="url(#ad)"/>
+<text x="894" y="922" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">instr_q[11:0]</text>
+<path d="M860 515 H880" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="old_pc_q" marker-end="url(#ad)"/>
+<rect x="880" y="503.0" width="142" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="951.0" y="520" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">old_pc_q / 8</text>
+<path d="M490 830 H510" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_plus_two" marker-end="url(#ad)"/>
+<rect x="510" y="818.0" width="164" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="592.0" y="835" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">pc_plus_two / 8</text>
+<path d="M1260 650 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd1" marker-end="url(#ad)"/>
+<text x="1320" y="641" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">rd1 / 8</text>
+<path d="M1260 745 H1320 V815 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd2" marker-end="url(#ad)"/>
+<text x="1283" y="737" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">rd2 / 8</text>
+<rect x="1280" y="473.0" width="100" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="1330.0" y="490" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">rd1 / 8</text>
+<path d="M1380 485 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd1" marker-end="url(#ad)"/>
+<rect x="1280" y="518.0" width="100" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="1330.0" y="535" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">rd2 / 8</text>
+<path d="M1380 530 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd2" marker-end="url(#ad)"/>
+<path d="M1540 510 H1560" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="branch_equal" marker-end="url(#ac)"/>
+<rect x="1560" y="498.0" width="155" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1637.5" y="515" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#145b98">branch_equal</text>
+<rect x="1277" y="678.0" width="111" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="1332.5" y="695" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.6" font-weight="500" fill="#17212a">old_pc_q / 8</text>
+<path d="M1388 690 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="old_pc_q" marker-end="url(#ad)"/>
+<path d="M1260 980 H1350 V855 H1400" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="imm_ext" marker-end="url(#ad)"/>
+<text x="1302" y="969" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">imm_ext / 8</text>
+<path d="M1495 670 H1545 V710 H1580" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="src_a" marker-end="url(#ad)"/>
+<text x="1545" y="645" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">src_a / 8</text>
+<path d="M1495 840 H1545 V795 H1580" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="src_b" marker-end="url(#ad)"/>
+<text x="1545" y="878" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">src_b / 8</text>
+<path d="M1740 755 H1780 V585 H1830" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_result" marker-end="url(#ad)"/>
+<text x="1792" y="740" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">alu_result / 8</text>
+<path d="M1780 755 V1015 H1800" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_result" marker-end="url(#ad)"/>
+<circle cx="1780" cy="755" r="4" fill="#17212a"/>
+<path d="M1970 585 H2180" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="dmem_addr_o" marker-end="url(#ad)"/>
+<text x="2072" y="575" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">dmem_addr_o / 8</text>
+<rect x="2058" y="638.0" width="90" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="2103.0" y="655" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">rd2 / 8</text>
+<path d="M2148 650 H2180" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="rd2" marker-end="url(#ad)"/>
+<text x="2118" y="640" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">dmem_wdata_o</text>
+<rect x="2058" y="698.0" width="106" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="2111.0" y="715" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#145b98">dmem_we_o</text>
+<path d="M2164 710 H2180" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="dmem_we_o" marker-end="url(#ac)"/>
+<path d="M2180 790 H2100 V1100 H1710 V975 H1800" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="dmem_rdata_i" marker-end="url(#ad)"/>
+<text x="2000" y="1091" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="500" fill="#17212a">dmem_rdata_i [7:0]</text>
+<path d="M1920 1000 H1960 V1170 H990 V810 H1040" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="writeback_data" marker-end="url(#ad)"/>
+<text x="1450" y="1161" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="500" fill="#17212a">writeback_data [7:0]  →  RF.WD</text>
+<rect x="510" y="1033.0" width="158" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="589.0" y="1050" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">alu_result / 8</text>
+<path d="M668 1045 H690" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_result" marker-end="url(#ad)"/>
+<rect x="510" y="1068.0" width="158" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="589.0" y="1085" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">pc_plus_two / 8</text>
+<path d="M668 1080 H690" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_plus_two" marker-end="url(#ad)"/>
+<rect x="510" y="1103.0" width="158" height="24" fill="#ffffff" stroke="#c2cbd1" stroke-width="1" rx="2"/>
+<text x="589.0" y="1120" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="500" fill="#17212a">imm_ext / 8</text>
+<path d="M668 1115 H690" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="imm_ext" marker-end="url(#ad)"/>
+<path d="M810 1080 H875 V1210 H275 V550 H320" fill="none" stroke="#17212a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_next" marker-end="url(#ad)"/>
+<text x="580" y="1201" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="500" fill="#17212a">pc_next [7:0]  →  PC.D</text>
+<rect x="30" y="515" width="185" height="180" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="3"/>
+<text x="122.5" y="548" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17212a">IMEM</text>
+<text x="122.5" y="569" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">external / ROM model</text>
+<rect x="2180" y="545" width="190" height="280" fill="#f5f8fa" stroke="#17212a" stroke-width="2" rx="3"/>
+<text x="2275.0" y="578" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17212a">DMEM</text>
+<text x="2275.0" y="599" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">external / RAM model</text>
+<text x="207" y="560" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">A</text>
+<text x="207" y="655" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RD</text>
+<text x="122" y="593" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17212a">8-bit address</text>
+<text x="122" y="613" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#17212a">16-bit read</text>
+<text x="122" y="679" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">combinational</text>
+<text x="2188" y="590" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">A</text>
+<text x="2188" y="655" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">WD</text>
+<text x="2188" y="715" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">WE</text>
+<text x="2188" y="795" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RD</text>
+<text x="2275" y="632" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#17212a">256 × 8 bits*</text>
+<text x="2275" y="754" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">comb. read</text>
+<text x="2275" y="772" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">clocked write</text>
+<path d="M2275 848 V825" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M2269 825 L2275 817 L2281 825" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="2275" y="863" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<rect x="320" y="495" width="160" height="110" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="400.0" y="527" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#17212a">PC</text>
+<text x="400.0" y="549" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">8-bit · reset = 0</text>
+<text x="328" y="558.0" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">D</text>
+<text x="472" y="558.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">Q</text>
+<text x="400.0" y="511" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="500" fill="#145b98">EN</text>
+<rect x="357.4" y="458.0" width="85.2" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="400.0" y="475" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">pc_write</text>
+<path d="M400.0 482 V495" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_write" marker-end="url(#ac)"/>
+<path d="M349 628 V605" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M343 605 L349 597 L355 605" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="349" y="643" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<path d="M427 628 V605" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="rst_ni"/>
+<circle cx="427" cy="608" r="3" fill="white" stroke="#145b98" stroke-width="1.4"/>
+<text x="427" y="643" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">rst_ni</text>
+<rect x="690" y="475" width="170" height="80" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="775.0" y="507" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#17212a">OldPC</text>
+<text x="775.0" y="529" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">8-bit · no reset</text>
+<text x="698" y="523.0" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">D</text>
+<text x="852" y="523.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">Q</text>
+<text x="775.0" y="491" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="500" fill="#145b98">EN</text>
+<rect x="732.4" y="438.0" width="85.2" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="775.0" y="455" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">ir_write</text>
+<path d="M775.0 462 V475" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="ir_write" marker-end="url(#ac)"/>
+<path d="M719 578 V555" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M713 555 L719 547 L725 555" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="719" y="593" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<rect x="690" y="605" width="170" height="220" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="775" y="646" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17212a">IR</text>
+<text x="775" y="669" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">16-bit · no reset</text>
+<text x="700" y="655" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">D</text>
+<text x="835" y="622" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="500" fill="#145b98">EN</text>
+<rect x="792.4" y="568.0" width="85.2" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="835.0" y="585" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">ir_write</text>
+<path d="M835 592 V605" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="ir_write" marker-end="url(#ac)"/>
+<path d="M733 848 V825" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M727 825 L733 817 L739 825" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="733" y="863" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<text x="852" y="635" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">[15:12]</text>
+<text x="852" y="685" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">[8:6]</text>
+<text x="852" y="725" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">[5:3]</text>
+<text x="852" y="765" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">[11:9]</text>
+<text x="852" y="805" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">[11:0]</text>
+<text x="700" y="795" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#52606a">Q slices</text>
+<rect x="330" y="790" width="160" height="80" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="410" y="823" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#17212a">+ 2</text>
+<text x="410" y="850" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">8-bit add</text>
+<text x="360" y="768" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="500" fill="#17212a">pc_q / 8</text>
+<rect x="1040" y="610" width="220" height="235" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="1150" y="637" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#17212a">Register file</text>
+<text x="1135" y="666" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">8 × 8 · r0 writable</text>
+<text x="1049" y="685" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RA1</text>
+<text x="1049" y="725" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RA2</text>
+<text x="1049" y="765" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">WA</text>
+<text x="1049" y="815" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">WD</text>
+<text x="1251" y="655" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RD1</text>
+<text x="1251" y="750" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#17212a">RD2</text>
+<text x="1150" y="805" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606a">2R / 1W</text>
+<text x="1150" y="626" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#17212a"></text>
+<rect x="1102.95" y="573.0" width="94.10000000000001" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1150.0" y="590" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">reg_write</text>
+<path d="M1150 597 V610" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="reg_write" marker-end="url(#ac)"/>
+<text x="1150" y="675" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#145b98">WE = reg_write</text>
+<path d="M1100 868 V845" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M1094 845 L1100 837 L1106 845" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="1100" y="883" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<path d="M1178 868 V845" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="rst_ni"/>
+<circle cx="1178" cy="848" r="3" fill="white" stroke="#145b98" stroke-width="1.4"/>
+<text x="1178" y="883" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">rst_ni</text>
+<rect x="1040" y="925" width="220" height="110" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="1150" y="959" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17212a">Immediate extend</text>
+<text x="1150" y="988" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">12 → 8 bit</text>
+<text x="1150" y="1012" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">I / S-B / J</text>
+<rect x="1089.6" y="888.0" width="120.80000000000001" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1150.0" y="905" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">imm_src[1:0]</text>
+<path d="M1150 912 V925" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="imm_src[1:0]" marker-end="url(#ac)"/>
+<rect x="1400" y="470" width="140" height="90" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="1470" y="511" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#17212a">==</text>
+<text x="1470" y="539" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">8-bit compare</text>
+<path d="M1400 620 L1495 641 L1495 699 L1400 720 Z" fill="white" stroke="#17212a" stroke-width="2"/>
+<text x="1408" y="655" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">0</text>
+<text x="1408" y="695" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">1</text>
+<text x="1458.9" y="675.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17212a">A</text>
+<rect x="1396.0" y="593.0" width="103.0" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1447.5" y="610" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">alu_src_pc</text>
+<path d="M1447.5 617 V630" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_src_pc" marker-end="url(#ac)"/>
+<path d="M1400 790 L1495 811 L1495 869 L1400 890 Z" fill="white" stroke="#17212a" stroke-width="2"/>
+<text x="1408" y="820" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">0</text>
+<text x="1408" y="860" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">1</text>
+<text x="1458.9" y="845.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17212a">B</text>
+<rect x="1391.55" y="763.0" width="111.9" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1447.5" y="780" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">alu_src_imm</text>
+<path d="M1447.5 787 V800" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_src_imm" marker-end="url(#ac)"/>
+<path d="M1580 665 L1740 715 L1740 795 L1580 845 L1580 790 L1610 755 L1580 720 Z" fill="white" stroke="#17212a" stroke-width="2"/>
+<text x="1665" y="751" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#17212a">ALU</text>
+<text x="1665" y="775" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#52606a">8 bit</text>
+<rect x="1600.15" y="655.0" width="129.7" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1665.0" y="672" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">alu_ctrl[2:0]</text>
+<path d="M1665 679 V692" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="alu_ctrl[2:0]" marker-end="url(#ac)"/>
+<rect x="1830" y="530" width="140" height="120" fill="#ffffff" stroke="#17212a" stroke-width="2" rx="0"/>
+<text x="1900.0" y="562" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#17212a">MAR</text>
+<text x="1900.0" y="584" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">8-bit · reset = 0</text>
+<text x="1838" y="598.0" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">D</text>
+<text x="1962" y="598.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#17212a">Q</text>
+<text x="1900.0" y="546" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="500" fill="#145b98">EN</text>
+<rect x="1830.7" y="493.0" width="138.60000000000002" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1900.0" y="510" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">mem_addr_write</text>
+<path d="M1900.0 517 V530" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="mem_addr_write" marker-end="url(#ac)"/>
+<path d="M1859 673 V650" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="clk_i"/>
+<path d="M1853 650 L1859 642 L1865 650" fill="none" stroke="#17212a" stroke-width="1.5"/>
+<text x="1859" y="688" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">clk_i</text>
+<path d="M1937 673 V650" fill="none" stroke="#145b98" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="square" data-net="rst_ni"/>
+<circle cx="1937" cy="653" r="3" fill="white" stroke="#145b98" stroke-width="1.4"/>
+<text x="1937" y="688" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="400" fill="#145b98">rst_ni</text>
+<path d="M690 1020 L810 1041 L810 1124 L690 1145 Z" fill="white" stroke="#17212a" stroke-width="2"/>
+<text x="698" y="1050" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">00</text>
+<text x="698" y="1085" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">01</text>
+<text x="698" y="1120" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">10</text>
+<text x="764.4" y="1087.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17212a">PC</text>
+<rect x="694.05" y="993.0" width="111.9" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="750.0" y="1010" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">pc_src[1:0]</text>
+<path d="M750.0 1017 V1030" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="pc_src[1:0]" marker-end="url(#ac)"/>
+<text x="750" y="1159" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" fill="#52606a">11 → 0 (default)</text>
+<path d="M1800 950 L1920 971 L1920 1029 L1800 1050 Z" fill="white" stroke="#17212a" stroke-width="2"/>
+<text x="1808" y="980" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">0</text>
+<text x="1808" y="1020" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="600" fill="#17212a">1</text>
+<text x="1874.4" y="1005.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17212a">WB</text>
+<rect x="1795.15" y="923.0" width="129.7" height="24" fill="#ffffff" stroke="#145b98" stroke-width="1" rx="2"/>
+<text x="1860.0" y="940" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13.5" font-weight="500" fill="#145b98">writeback_alu</text>
+<path d="M1860.0 947 V960" fill="none" stroke="#145b98" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="square" data-net="writeback_alu" marker-end="url(#ac)"/>
+<text x="320" y="920" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#17212a">PC next selection</text>
+<text x="320" y="946" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#17212a">00: branch target</text>
+<text x="320" y="968" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#17212a">01: pc_q + 2</text>
+<text x="320" y="990" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#17212a">10: absolute jump</text>
+<text x="320" y="1012" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#17212a">11: zero (default)</text>
+<text x="30" y="730" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">* Wrapper memory models;</text>
+<text x="30" y="749" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">  external to routed core.</text>
+<text x="2180" y="890" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">* RTL wrapper model.</text>
+<text x="2180" y="909" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">  No memory macro in core.</text>
+<text x="30" y="1284" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#52606a">Black: data nets   ·   Blue: control nets (1 bit unless indexed)   ·   Filled dot: electrical junction   ·   Unmarked crossing: no connection</text>
+<text x="30" y="1311" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#52606a">Repeated named terminals are the same RTL net. Clock/reset pins are local labels. IR and OldPC capture on ir_write and have no reset.</text>
+<text x="2370" y="1311" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#52606a">External memory behavior: rtl/top.sv, rtl/imem.sv, rtl/dmem.sv</text>
+</svg>

@@ -1,0 +1,46 @@
+net,width_bits,source,loads,notes
+clk_i,1,Core.clk_i,Controller.clk_i; PC.clk_i; IR clock; OldPC clock; RF.clk_i; MAR.clk_i; wrapper DMEM.clk_i,Rising edge; wrapper uses same top-level clock
+rst_ni,1,Core.rst_ni,Controller.rst_ni; PC.rst_ni; RF.rst_ni; MAR.rst_ni,Async active-low; IR/OldPC not reset
+pc_next,8,PC mux.y_o,PC.d_i,
+pc_q,8,PC.q_o,OldPC.D; PC+2.A; Core.imem_addr_o,Core.imem_addr_o alias; wrapper IMEM.addr_i
+imem_rdata_i,16,External IMEM.rdata_o,IR.D,Core input
+instr_q,16,IR.Q,Static bit slices,
+op,4,IR.Q[15:12],Controller.op_i,Through Datapath.op_o
+rs1,3,IR.Q[8:6],RF.raddr1_i,Slice notation only
+rs2,3,IR.Q[5:3],RF.raddr2_i,Slice notation only
+rd,3,IR.Q[11:9],RF.waddr_i,Slice notation only
+instr_q[11:0],12,IR.Q[11:0],Extend.instr_i,
+old_pc_q,8,OldPC.Q,SrcA.d1,
+pc_plus_two,8,PC+2.Y,PC mux.d1_i,Modulo 256
+rd1,8,RF.rdata1_o,SrcA.d0; Comparator.A,
+rd2,8,RF.rdata2_o,SrcB.d0; Comparator.B; Core.dmem_wdata_o,Alias to wrapper DMEM.wdata_i
+branch_equal,1,Comparator.Y,Controller.branch_equal_i,Via Datapath.branch_equal_o
+imm_ext,8,Extend.imm_ext_o,SrcB.d1; PC mux.d2_i,
+src_a,8,SrcA.Y,ALU.a_i,
+src_b,8,SrcB.Y,ALU.b_i,
+alu_result,8,ALU.result_o,MAR.d_i; WB.d1; PC mux.d0_i,
+dmem_addr_o,8,MAR.q_o,Core.dmem_addr_o; External DMEM.addr_i,
+dmem_rdata_i,8,External DMEM.rdata_o,WB.d0,Core input
+writeback_data,8,WB.Y,RF.wdata_i,
+pc_write,1,Controller.pc_write_o,Datapath.pc_write_i; PC.en_i,
+ir_write,1,Controller.ir_write_o,Datapath.ir_write_i; IR.EN; OldPC.EN,
+reg_write,1,Controller.reg_write_o,Datapath.reg_write_i; RF.we_i,
+mem_addr_write,1,Controller.mem_addr_write_o,Datapath.mem_addr_write_i; MAR.en_i,
+dmem_we_o,1,Controller.mem_write_o,Core.dmem_we_o; External DMEM.we_i,Not a datapath input
+imm_src,2,Controller.imm_src_o,Datapath.imm_src_i; Extend.imm_src_i,
+alu_src_pc,1,Controller.alu_src_pc_o,Datapath.alu_src_pc_i; SrcA.SEL,
+alu_src_imm,1,Controller.alu_src_imm_o,Datapath.alu_src_imm_i; SrcB.SEL,
+pc_src,2,Controller.pc_src_o,Datapath.pc_src_i; PC mux.sel_i,
+writeback_alu,1,Controller.writeback_alu_o,Datapath.writeback_alu_i; WB.SEL,
+alu_ctrl,3,Controller.alu_ctrl_o,Datapath.alu_ctrl_i; ALU.alu_ctrl_i,
+valid_q,1,Controller state flop,mem_addr_write and retire equations,Internal controller
+mem_pending_q,1,Controller state flop,mem_addr_write and retire equations,Internal controller
+op_alu_r,1,Opcode decode,reg_write; writeback_alu; alu_src_imm,Internal controller
+op_alu_i,1,Opcode decode,reg_write; writeback_alu,Internal controller
+op_load,1,Opcode decode,is_memory; reg_write,Internal controller
+op_store,1,Opcode decode,is_memory; mem_write,Internal controller
+op_beq,1,Opcode decode,redirect; alu_src_pc,Internal controller
+op_jump,1,Opcode decode,redirect; pc_src,Internal controller
+is_memory,1,op_load | op_store,mem_addr_write; retire,Internal controller
+retire,1,Controller retire expression,reg_write; mem_write; redirect,Internal controller
+redirect,1,Controller redirect expression,valid_q.D; pc_src,Internal controller
