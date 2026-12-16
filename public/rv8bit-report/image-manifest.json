@@ -26,38 +26,6 @@
     "width": 1660,
     "height": 986
   },
-  "selected-datapath": {
-    "file": "images/selected-v027-datapath-paper.webp",
-    "source": "ghostwriter_images/context/4ddd9302-42e3-53d2-8467-2f7dfe913f40.webp",
-    "label": "v0.2.7 core microarchitecture (paper style)",
-    "group": "Selected architecture",
-    "description": "User-selected clean paper-style presentation of the selected v0.2.7 core."
-  },
-  "selected-controller": {
-    "file": "images/selected-v027-controller-paper.webp",
-    "source": "ghostwriter_images/context/a353278f-4cb8-5d9c-be34-1b775ecb56f0.webp",
-    "label": "v0.2.7 controller state transitions (paper style)",
-    "group": "Selected architecture",
-    "description": "User-selected clean paper-style presentation of the selected v0.2.7 control-state diagram and equations."
-  },
-  "selected-paper-datapath": {
-    "file": "images/selected-paper-datapath.webp",
-    "source": "rv8bit_core_microarchitecture_schematic.png",
-    "label": "Paper-style datapath study sketch",
-    "group": "Selected architecture",
-    "description": "User-selected stylistic redraw; not the authoritative wiring reference. Refer to the RTL-derived SVG for exact port connectivity.",
-    "width": 1586,
-    "height": 992
-  },
-  "selected-paper-fsm": {
-    "file": "images/selected-paper-fsm.webp",
-    "source": "hand_drawn_rv8bit_controller_fsm_diagram.png",
-    "label": "Paper-style controller study sketch",
-    "group": "Selected architecture",
-    "description": "User-selected stylistic redraw of state transitions; refer to RTL-derived state diagram and control table.",
-    "width": 1586,
-    "height": 992
-  },
   "baseline-wave": {
     "file": "images/baseline-wave.webp",
     "source": "Screenshot from 2026-12-15 12-53-30.png",
@@ -327,5 +295,47 @@
     "description": "Supplied KLayout capture. Exact run is not visible in the screenshot; shown only as a layout inspection view, not used for version-specific metrics.",
     "width": 1491,
     "height": 1012
+  },
+  "selected-datapath": {
+    "file": "images/rv8bit-v027-datapath.webp",
+    "source": "RV8bit-v0.2.7-datapath.webp",
+    "label": "v0.2.7 Selected datapath",
+    "group": "Selected architecture",
+    "description": "User-supplied datapath drawing: 16-bit instruction path, 8-bit data path, fetch and execute registers, MAR, ALU and write-back selection.",
+    "width": 2048,
+    "height": 1098
+  },
+  "selected-controller": {
+    "file": "images/rv8bit-v027-pipeline-controller.webp",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 2",
+    "label": "v0.2.7 Pipeline controller",
+    "group": "Selected architecture",
+    "description": "Opcode, immediate and ALU decoders; operand and write-back selection; two-bit state register and phase/commit logic.",
+    "width": 3969,
+    "height": 2807,
+    "reference": "reference/RV8bit-v0.2.7-Control.pdf",
+    "render_dpi": 240
+  },
+  "selected-moore": {
+    "file": "images/rv8bit-v027-moore-fsm.webp",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 1",
+    "label": "v0.2.7 Expanded Moore state diagram",
+    "group": "Selected architecture",
+    "description": "Instruction-class and branch-result expansion of the pipeline phases. Only valid_q and mem_pending_q are stored by the controller; the additional nodes are not additional hardware state bits or cycles.",
+    "width": 3969,
+    "height": 2807,
+    "reference": "reference/RV8bit-v0.2.7-Control.pdf",
+    "render_dpi": 240
+  },
+  "selected-rtl-fsm": {
+    "file": "images/rv8bit-v027-rtl-state-transitions.webp",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 3",
+    "label": "v0.2.7 RTL state transitions and control at the rising edge",
+    "group": "Selected architecture",
+    "description": "Three reachable phases: 00 fill/bubble, 10 execute and 11 memory. State 01 is unreachable. A redirect invalidates the captured sequential instruction.",
+    "width": 3969,
+    "height": 2807,
+    "reference": "reference/RV8bit-v0.2.7-Control.pdf",
+    "render_dpi": 240
   }
 }
