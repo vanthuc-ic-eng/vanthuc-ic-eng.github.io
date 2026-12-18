@@ -1,0 +1,16 @@
+OpenROAD edf00dff99f6c40d67a30c0e22a8191c5d2ed9d6 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+RF: 224 cells
+ALU_WB: 94 cells
+CTL: 65 cells
+Placement Analysis
+---------------------------------
+total displacement      28717.4 u
+average displacement       30.9 u
+max displacement          119.6 u
+original HPWL           14867.0 u
+legalized HPWL          30967.5 u
+delta HPWL                  108 %
+

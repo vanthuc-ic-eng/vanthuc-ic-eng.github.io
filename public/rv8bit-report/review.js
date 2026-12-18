@@ -32,3 +32,25 @@ buttons.forEach((b,i)=>b.addEventListener('click',()=>{openedBy=b;if(!dialog.ope
 $('#zoom-in').addEventListener('click',()=>setZoom(zoom*1.3));$('#zoom-out').addEventListener('click',()=>setZoom(zoom/1.3));$('#fit-img').addEventListener('click',reset);$('#actual-img').addEventListener('click',()=>{dx=dy=0;zoom=1;render()});$('#prev-img').addEventListener('click',()=>load(current-1));$('#next-img').addEventListener('click',()=>load(current+1));$('#close-viewer').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('modal-open');openedBy?.focus({preventScroll:true})});
 stage.addEventListener('wheel',e=>{e.preventDefault();const r=stage.getBoundingClientRect();setZoom(zoom*Math.exp(-e.deltaY*.0016),e.clientX-r.left,e.clientY-r.top)},{passive:false});stage.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={x:e.clientX,y:e.clientY,dx,dy,id:e.pointerId};stage.setPointerCapture(e.pointerId);stage.classList.add('dragging')});stage.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;dx=drag.dx+e.clientX-drag.x;dy=drag.dy+e.clientY-drag.y;render()});for(const evt of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(evt,()=>{drag=null;stage.classList.remove('dragging')});stage.addEventListener('dblclick',()=>setZoom(zoom*1.5));dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();load(current+1)}else if(e.key==='ArrowLeft'){e.preventDefault();load(current-1)}else if(e.key==='+'||e.key==='=')setZoom(zoom*1.3);else if(e.key==='-')setZoom(zoom/1.3);else if(e.key==='0')reset()});window.addEventListener('resize',()=>{if(dialog.open)reset()});
 })();
+
+// One shared text viewer for linked original reports and logs.
+(() => {
+ const box=document.getElementById('rv8-source-dialog');
+ const title=document.getElementById('rv8-source-title');
+ const content=document.getElementById('rv8-source-content');
+ const close=document.getElementById('rv8-source-close');
+ let opener=null, serial=0;
+ document.addEventListener('click',async event => {
+  const link=event.target.closest('a.rv8-source');
+  if(!link)return;
+  event.preventDefault();
+  opener=link; const request=++serial;
+  title.textContent=decodeURIComponent(link.href.split('/').pop());
+  content.textContent='Loading…'; box.showModal();
+  try { const response=await fetch(link.href); if(!response.ok)throw new Error('HTTP '+response.status);
+   const data=await response.text(); if(request===serial)content.textContent=data;
+  } catch (_) { if(request===serial)content.textContent='Source file unavailable.'; }
+ });
+ close.addEventListener('click',()=>box.close());
+ box.addEventListener('close',()=>{serial++;opener?.focus({preventScroll:true})});
+})();

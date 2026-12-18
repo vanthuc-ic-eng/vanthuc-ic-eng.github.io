@@ -1,0 +1,128 @@
+OpenROAD edf00dff99f6c40d67a30c0e22a8191c5d2ed9d6 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[INFO RCX-0431] Defined process_corner NOM with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner NOM
+[INFO RCX-0435] Reading extraction model file /sky-pdk/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre ...
+[INFO RCX-0436] RC segment generation riscv_mini (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 3332 rc segments
+[INFO RCX-0439] Coupling Cap extraction riscv_mini ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 7920 wires extracted
+[INFO RCX-0442] 100% of 7920 wires extracted
+[INFO RCX-0045] Extract 652 nets, 3983 rsegs, 3983 caps, 9914 ccs
+[INFO RCX-0443] 652 nets finished
+worst slack 0.45
+worst slack 0.09
+tns 0.00
+Clock clk_i
+   0.85 source latency _821_/CLK ^
+  -0.80 target latency _763_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.30 setup skew
+
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_701_/A                                 0.75    1.05   -0.30 (VIOLATED)
+_706_/A2                                0.75    1.05   -0.30 (VIOLATED)
+_707_/C1                                0.75    1.05   -0.30 (VIOLATED)
+_699_/Y                                 0.75    1.05   -0.30 (VIOLATED)
+_452_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_387_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_451_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_555_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_554_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_596_/A1                                0.75    0.97   -0.22 (VIOLATED)
+_595_/A1                                0.75    0.97   -0.22 (VIOLATED)
+u_datapath.u_regfile.g_bit[2].u_out1/Y    0.75    0.97   -0.22 (VIOLATED)
+_363_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_454_/A1                                0.75    0.97   -0.22 (VIOLATED)
+_447_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_559_/A                                 0.75    0.97   -0.22 (VIOLATED)
+_588_/A1                                0.75    0.97   -0.22 (VIOLATED)
+_589_/A1                                0.75    0.97   -0.22 (VIOLATED)
+u_datapath.u_regfile.g_bit[1].u_out1/Y    0.75    0.97   -0.22 (VIOLATED)
+_444_/A                                 0.75    0.92   -0.17 (VIOLATED)
+_445_/A                                 0.75    0.92   -0.17 (VIOLATED)
+_362_/A                                 0.75    0.92   -0.17 (VIOLATED)
+_582_/A1                                0.75    0.92   -0.17 (VIOLATED)
+_562_/A1                                0.75    0.92   -0.17 (VIOLATED)
+_583_/A1                                0.75    0.92   -0.17 (VIOLATED)
+_584_/A1                                0.75    0.92   -0.17 (VIOLATED)
+u_datapath.u_regfile.g_bit[0].u_out1/Y    0.75    0.92   -0.17 (VIOLATED)
+_392_/B1                                0.75    0.89   -0.14 (VIOLATED)
+_461_/A                                 0.75    0.89   -0.14 (VIOLATED)
+_388_/A1                                0.75    0.89   -0.14 (VIOLATED)
+_462_/A                                 0.75    0.89   -0.14 (VIOLATED)
+_608_/A1                                0.75    0.89   -0.14 (VIOLATED)
+_612_/A1                                0.75    0.89   -0.14 (VIOLATED)
+_543_/A                                 0.75    0.89   -0.14 (VIOLATED)
+_609_/A1                                0.75    0.89   -0.14 (VIOLATED)
+_546_/A                                 0.75    0.89   -0.14 (VIOLATED)
+u_datapath.u_regfile.g_bit[4].u_out1/Y    0.75    0.89   -0.14 (VIOLATED)
+_477_/A                                 0.75    0.84   -0.09 (VIOLATED)
+_391_/B2                                0.75    0.84   -0.09 (VIOLATED)
+_385_/B2                                0.75    0.84   -0.09 (VIOLATED)
+_368_/A                                 0.75    0.84   -0.09 (VIOLATED)
+_627_/A1                                0.75    0.84   -0.09 (VIOLATED)
+_626_/A1                                0.75    0.84   -0.09 (VIOLATED)
+u_datapath.u_regfile.g_bit[7].u_out1/Y    0.75    0.84   -0.09 (VIOLATED)
+_390_/A                                 0.75    0.80   -0.05 (VIOLATED)
+_456_/A                                 0.75    0.80   -0.05 (VIOLATED)
+_457_/A                                 0.75    0.80   -0.05 (VIOLATED)
+_602_/A1                                0.75    0.80   -0.05 (VIOLATED)
+_566_/A                                 0.75    0.80   -0.05 (VIOLATED)
+_603_/A1                                0.75    0.80   -0.05 (VIOLATED)
+_550_/A                                 0.75    0.80   -0.05 (VIOLATED)
+u_datapath.u_regfile.g_bit[3].u_out1/Y    0.75    0.80   -0.05 (VIOLATED)
+_696_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_742_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_728_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_711_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_703_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_736_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_689_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_686_/Y                                 0.75    0.79   -0.04 (VIOLATED)
+_719_/S                                 0.75    0.79   -0.04 (VIOLATED)
+_387_/B                                 0.75    0.78   -0.03 (VIOLATED)
+_438_/A                                 0.75    0.78   -0.03 (VIOLATED)
+_552_/A0                                0.75    0.78   -0.03 (VIOLATED)
+u_datapath.u_regfile.g_bit[2].u_out2/Y    0.75    0.78   -0.03 (VIOLATED)
+_467_/A                                 0.75    0.77   -0.02 (VIOLATED)
+_466_/A                                 0.75    0.77   -0.02 (VIOLATED)
+_365_/A                                 0.75    0.77   -0.02 (VIOLATED)
+_616_/A1                                0.75    0.77   -0.02 (VIOLATED)
+_615_/A1                                0.75    0.77   -0.02 (VIOLATED)
+_540_/A                                 0.75    0.77   -0.02 (VIOLATED)
+_544_/A                                 0.75    0.77   -0.02 (VIOLATED)
+u_datapath.u_regfile.g_bit[5].u_out1/Y    0.75    0.77   -0.02 (VIOLATED)
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_3_5__f_clk_i/X                    10     21    -11 (VIOLATED)
+clkbuf_3_0__f_clk_i/X                    10     16     -6 (VIOLATED)
+clkbuf_3_1__f_clk_i/X                    10     15     -5 (VIOLATED)
+clkbuf_3_4__f_clk_i/X                    10     15     -5 (VIOLATED)
+clkbuf_3_6__f_clk_i/X                    10     14     -4 (VIOLATED)
+clkbuf_3_2__f_clk_i/X                    10     13     -3 (VIOLATED)
+
+Design area 8068 u^2 49% utilization.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             4.89e-04   1.62e-04   1.21e-09   6.51e-04  50.9%
+Combinational          1.21e-04   1.94e-04   2.00e-09   3.15e-04  24.6%
+Clock                  1.59e-04   1.54e-04   4.15e-10   3.13e-04  24.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  7.69e-04   5.10e-04   3.62e-09   1.28e-03 100.0%
+                          60.1%      39.9%       0.0%

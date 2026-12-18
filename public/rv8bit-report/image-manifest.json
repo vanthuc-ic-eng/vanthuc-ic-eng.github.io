@@ -337,5 +337,59 @@
     "height": 2807,
     "reference": "reference/RV8bit-v0.2.7-Control.pdf",
     "render_dpi": 240
+  },
+  "baseline-handshake-datapath": {
+    "file": "images/baseline-handshake-datapath.png",
+    "source": "RV8bit-baseline-handshake/RV8bit-baseline-datapath.png",
+    "label": "Baseline handshake datapath",
+    "group": "Baseline handshake",
+    "description": "Multicycle datapath with IMEM/DMEM valid/ready and held memory address.",
+    "width": 4800,
+    "height": 2640
+  },
+  "baseline-handshake-controller": {
+    "file": "images/baseline-handshake-controller.png",
+    "source": "RV8bit-baseline-handshake/RV8bit-baseline-controller.png",
+    "label": "Baseline handshake controller",
+    "group": "Baseline handshake",
+    "description": "Control decoder and state register; transaction completion uses IMEM/DMEM fire.",
+    "width": 4800,
+    "height": 2640
+  },
+  "baseline-handshake-fsm": {
+    "file": "images/baseline-handshake-fsm.png",
+    "source": "RV8bit-baseline-handshake/RV8bit-baseline-fsm.png",
+    "label": "Baseline handshake state machine",
+    "group": "Baseline handshake",
+    "description": "Multicycle states with instruction and data handshake wait loops.",
+    "width": 4800,
+    "height": 2640
+  },
+  "v010-datapath": {
+    "file": "images/v010-datapath.png",
+    "source": "RV8bit-v0.1.0-BW/RV8bit-BW-datapath.png",
+    "label": "v0.1.0 IF/X pipeline datapath",
+    "group": "v0.1.0 pipeline",
+    "description": "Two-stage IF/X datapath and external IMEM/DMEM handshake.",
+    "width": 4800,
+    "height": 2640
+  },
+  "v010-controller": {
+    "file": "images/v010-controller.png",
+    "source": "RV8bit-v0.1.0-BW/RV8bit-BW-controller.png",
+    "label": "v0.1.0 pipeline controller",
+    "group": "v0.1.0 pipeline",
+    "description": "Opcode decode, valid register, request and retirement control.",
+    "width": 4800,
+    "height": 2640
+  },
+  "v010-states": {
+    "file": "images/v010-states.png",
+    "source": "RV8bit-v0.1.0-BW/RV8bit-BW-states.png",
+    "label": "v0.1.0 state transitions",
+    "group": "v0.1.0 pipeline",
+    "description": "EMPTY, EXECUTE and MEMORY phases with valid/ready transitions.",
+    "width": 4800,
+    "height": 2640
   }
 }

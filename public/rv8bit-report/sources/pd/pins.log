@@ -1,0 +1,19 @@
+OpenROAD edf00dff99f6c40d67a30c0e22a8191c5d2ed9d6 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO PPL-0048] Restrict pins [ imem_addr_o[0] imem_addr_o[1] imem_addr_o[2] imem_addr_o[3] imem_addr_o[4] ... ] to region 0.00u-139.68u at the LEFT edge.
+[INFO PPL-0044] Pin group: [ imem_addr_o[0] imem_addr_o[1] imem_addr_o[2] imem_addr_o[3] imem_addr_o[4] ... ]
+[INFO PPL-0048] Restrict pins [ dmem_addr_o[0] dmem_addr_o[1] dmem_addr_o[2] dmem_addr_o[3] dmem_addr_o[4] ... ] to region 0.00u-139.68u at the RIGHT edge.
+[INFO PPL-0044] Pin group: [ dmem_addr_o[0] dmem_addr_o[1] dmem_addr_o[2] dmem_addr_o[3] dmem_addr_o[4] ... ]
+[INFO PPL-0048] Restrict pins [ clk_i rst_ni ] to region 0.00u-139.68u at the TOP edge.
+Found 0 macro blocks.
+[INFO PPL-0010] Tentative 0 to set up sections.
+[INFO PPL-0001] Number of slots           244
+[INFO PPL-0002] Number of I/O             55
+[INFO PPL-0003] Number of I/O w/sink      55
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0006] Slots increase factor     0.01
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 4775.51 um.
