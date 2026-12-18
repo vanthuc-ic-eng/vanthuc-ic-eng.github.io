@@ -1,0 +1,77 @@
+OpenROAD edf00dff99f6c40d67a30c0e22a8191c5d2ed9d6 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING GPL-0115] -disable_timing_driven is deprecated.
+[WARNING GPL-0116] -disable_routability_driven is deprecated.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.060  5.440 ) ( 134.320 133.280 ) um
+[INFO GPL-0006] NumInstances:               929
+[INFO GPL-0007] NumPlaceInstances:          615
+[INFO GPL-0008] NumFixedInstances:          314
+[INFO GPL-0009] NumDummyInstances:            0
+[INFO GPL-0010] NumNets:                    643
+[INFO GPL-0011] NumPins:                   2400
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 139.675 139.675 ) um
+[INFO GPL-0013] CoreBBox: (  5.060  5.440 ) ( 134.320 133.280 ) um
+[INFO GPL-0016] CoreArea:             16524.598 um^2
+[INFO GPL-0017] NonPlaceInstsArea:      628.102 um^2
+[INFO GPL-0018] PlaceInstsArea:        7567.258 um^2
+[INFO GPL-0019] Util:                    47.603 %
+[INFO GPL-0020] StdInstsArea:          7567.258 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[InitialPlace]  Iter: 1 CG residual: 0.00000011 HPWL: 13335925
+[InitialPlace]  Iter: 2 CG residual: 0.00000004 HPWL: 10563351
+[InitialPlace]  Iter: 3 CG residual: 0.00000012 HPWL: 10524460
+[InitialPlace]  Iter: 4 CG residual: 0.00000008 HPWL: 10551993
+[InitialPlace]  Iter: 5 CG residual: 0.00000012 HPWL: 10552924
+[INFO GPL-0031] FillerInit:NumGCells:       713
+[INFO GPL-0032] FillerInit:NumGNets:        643
+[INFO GPL-0033] FillerInit:NumGPins:       2400
+[INFO GPL-0023] TargetDensity:            0.550
+[INFO GPL-0024] AvrgPlaceInstArea:       12.304 um^2
+[INFO GPL-0025] IdealBinArea:            22.372 um^2
+[INFO GPL-0026] IdealBinCnt:                738
+[INFO GPL-0027] TotalBinArea:         16524.598 um^2
+[INFO GPL-0028] BinCnt:        16     16
+[INFO GPL-0029] BinSize: (  8.079  7.990 )
+[INFO GPL-0030] NumBins: 256
+[NesterovSolve] Iter:    1 overflow: 0.919 HPWL: 6412650
+[NesterovSolve] Iter:   10 overflow: 0.853 HPWL: 7897927
+[NesterovSolve] Iter:   20 overflow: 0.843 HPWL: 7981725
+[NesterovSolve] Iter:   30 overflow: 0.847 HPWL: 7922667
+[NesterovSolve] Iter:   40 overflow: 0.850 HPWL: 7905242
+[NesterovSolve] Iter:   50 overflow: 0.851 HPWL: 7919361
+[NesterovSolve] Iter:   60 overflow: 0.851 HPWL: 7913165
+[NesterovSolve] Iter:   70 overflow: 0.851 HPWL: 7911515
+[NesterovSolve] Iter:   80 overflow: 0.849 HPWL: 7918661
+[NesterovSolve] Iter:   90 overflow: 0.848 HPWL: 7919618
+[NesterovSolve] Iter:  100 overflow: 0.847 HPWL: 7922525
+[NesterovSolve] Iter:  110 overflow: 0.847 HPWL: 7930379
+[NesterovSolve] Iter:  120 overflow: 0.847 HPWL: 7939362
+[NesterovSolve] Iter:  130 overflow: 0.845 HPWL: 7954412
+[NesterovSolve] Iter:  140 overflow: 0.842 HPWL: 7978608
+[NesterovSolve] Iter:  150 overflow: 0.839 HPWL: 8012078
+[NesterovSolve] Iter:  160 overflow: 0.834 HPWL: 8061922
+[NesterovSolve] Iter:  170 overflow: 0.824 HPWL: 8143502
+[NesterovSolve] Iter:  180 overflow: 0.808 HPWL: 8341491
+[NesterovSolve] Iter:  190 overflow: 0.782 HPWL: 8771464
+[NesterovSolve] Iter:  200 overflow: 0.748 HPWL: 9271073
+[NesterovSolve] Iter:  210 overflow: 0.716 HPWL: 9686209
+[NesterovSolve] Iter:  220 overflow: 0.692 HPWL: 10270748
+[NesterovSolve] Iter:  230 overflow: 0.653 HPWL: 10724792
+[NesterovSolve] Iter:  240 overflow: 0.614 HPWL: 11388521
+[NesterovSolve] Iter:  250 overflow: 0.575 HPWL: 12023151
+[NesterovSolve] Iter:  260 overflow: 0.532 HPWL: 12630435
+[NesterovSolve] Iter:  270 overflow: 0.484 HPWL: 13046834
+[NesterovSolve] Iter:  280 overflow: 0.436 HPWL: 13506677
+[NesterovSolve] Iter:  290 overflow: 0.375 HPWL: 13774443
+[NesterovSolve] Iter:  300 overflow: 0.314 HPWL: 13958011
+[NesterovSolve] Iter:  310 overflow: 0.277 HPWL: 14192997
+[NesterovSolve] Iter:  320 overflow: 0.245 HPWL: 14424111
+[NesterovSolve] Iter:  330 overflow: 0.201 HPWL: 14570939
+[NesterovSolve] Iter:  340 overflow: 0.167 HPWL: 14674244
+[NesterovSolve] Iter:  350 overflow: 0.142 HPWL: 14776977
+[NesterovSolve] Iter:  360 overflow: 0.120 HPWL: 14850544
+[NesterovSolve] Finished with Overflow: 0.099933

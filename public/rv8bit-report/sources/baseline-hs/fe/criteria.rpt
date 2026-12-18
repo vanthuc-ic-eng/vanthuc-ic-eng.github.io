@@ -1,0 +1,7 @@
+FE12 criteria: FAIL
+Pre-PnR, ideal clock, 10 ns. Area and power have no acceptance threshold.
+Cells: 593   Area (um^2): 8013.9360
+Corner                        Setup WS     Hold WS    Setup TNS    Hold TNS  Setup/Hold violations    Slew/Cap/Fanout   Issues
+nom_ff_n40C_1v95                4.399167    0.067676     0.000000    0.000000     0/0              139/1    /9       cap,slew,fanout
+nom_ss_100C_1v60               -3.107793    0.736907   -36.340848    0.000000    33/0              167/1    /9       setup,cap,slew,fanout
+nom_tt_025C_1v80                3.713247    0.245334     0.000000    0.000000     0/0              139/1    /9       cap,slew,fanout

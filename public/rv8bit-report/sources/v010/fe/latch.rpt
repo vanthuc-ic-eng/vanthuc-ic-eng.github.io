@@ -1,0 +1,13 @@
+
+25. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\regfile.\regs[0]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[1]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[2]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[3]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[4]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[5]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[6]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\regfile.\regs[7]' from process `\regfile.$proc$/work/rtl/regfile.sv:0$136'.
+No latch inferred for signal `\extend.\imm_ext_o' from process `\extend.$proc$/work/rtl/extend.sv:0$103'.
+No latch inferred for signal `\alu.\result_o' from process `\alu.$proc$/work/rtl/alu.sv:0$98'.
+No latch inferred for signal `\controller.\alu_d' from process `\controller.$proc$/work/rtl/controller.sv:0$89'.

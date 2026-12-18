@@ -1,0 +1,18 @@
+
+25. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\regfile.$mem2reg_rd$\regs$/work/rtl/regfile.sv:28$55_DATA' from process `\regfile.$proc$/work/rtl/regfile.sv:0$69'.
+No latch inferred for signal `\regfile.$mem2reg_rd$\regs$/work/rtl/regfile.sv:27$54_DATA' from process `\regfile.$proc$/work/rtl/regfile.sv:0$66'.
+No latch inferred for signal `\extend.\imm_ext_o' from process `\extend.$proc$/work/rtl/extend.sv:0$50'.
+No latch inferred for signal `\alu.\result_o' from process `\alu.$proc$/work/rtl/alu.sv:0$35'.
+No latch inferred for signal `\controller.\imm_src_o' from process `\controller.$proc$/work/rtl/controller.sv:0$24'.
+No latch inferred for signal `\controller.\alu_ctrl_o' from process `\controller.$proc$/work/rtl/controller.sv:0$23'.
+No latch inferred for signal `\controller.\mem_write_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\ir_write_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\reg_write_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\alu_src_a_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\alu_src_b_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\result_src_o' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\pc_update' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\branch' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\alu_op' from process `\controller.$proc$/work/rtl/controller.sv:0$20'.
+No latch inferred for signal `\controller.\next_state_d' from process `\controller.$proc$/work/rtl/controller.sv:0$18'.

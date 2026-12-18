@@ -1,0 +1,13 @@
+Current RTL functional netlist activity — TT 25 C / 1.80 V / 10 ns
+Zero-wait memory; ideal clock; no SDF or extracted RC.
+Cells: 593 Area (um^2): 8013.9360
+Workload           cycles     inst      CPI   internal(mW) switching(mW) leakage(mW)    total(mW)   pJ/inst   pins
+alu-1               4096     1024 4.000000     0.67314273     0.14315784  0.00000351   0.81630406  32.652162 2492/2492
+smoke-1              290       70 4.142857     0.69576339     0.15775526  0.00000344   0.85352210  35.360201 2492/2492
+mixed-1             3896     1000 3.896000     0.71024254     0.16674380  0.00000320   0.87698957  34.167513 2492/2492
+mixed-42            3937     1000 3.937000     0.71042194     0.16685836  0.00000317   0.87728346  34.538650 2492/2492
+mixed-72953         3943     1000 3.943000     0.70548873     0.16358039  0.00000333   0.86907245  34.267527 2492/2492
+Mixed total: 11776 cycles / 3000 inst / CPI=3.925333
+Mixed weighted power (mW): 0.87443690
+Mixed energy (pJ/inst): 34.324563
+PASS gate replay and pin annotation; power is an estimate, not a budget gate.

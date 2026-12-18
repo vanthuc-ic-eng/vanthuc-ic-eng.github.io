@@ -1,0 +1,41 @@
+Startpoint: _1021_ (rising edge-triggered flip-flop clocked by clk_i)
+Endpoint: _0915_ (rising edge-triggered flip-flop clocked by clk_i)
+Path Group: clk_i
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _1021_/CLK (sky130_fd_sc_hd__dfrtp_2)
+   0.981878    0.981878 v _1021_/Q (sky130_fd_sc_hd__dfrtp_2)
+   1.904053    2.885931 v _0465_/X (sky130_fd_sc_hd__or4b_2)
+   0.803227    3.689158 v _0642_/X (sky130_fd_sc_hd__mux2_1)
+   0.778505    4.467663 v _0643_/X (sky130_fd_sc_hd__mux2_1)
+   0.674872    5.142535 v _0704_/X (sky130_fd_sc_hd__or2_2)
+   0.421349    5.563883 v _0705_/X (sky130_fd_sc_hd__and2_2)
+   1.471110    7.034993 v _0724_/X (sky130_fd_sc_hd__or4_2)
+   0.989628    8.024621 v _0725_/X (sky130_fd_sc_hd__or3_2)
+   0.470984    8.495605 v _0727_/X (sky130_fd_sc_hd__a31o_2)
+   0.429105    8.924710 v _0729_/X (sky130_fd_sc_hd__a31o_2)
+   1.401025   10.325735 v _0744_/X (sky130_fd_sc_hd__or4_2)
+   0.972305   11.298040 v _0745_/X (sky130_fd_sc_hd__or3_2)
+   0.543961   11.842002 ^ _0746_/X (sky130_fd_sc_hd__or3b_2)
+   0.746819   12.588821 v _0754_/X (sky130_fd_sc_hd__mux2_1)
+   0.000000   12.588821 v _0915_/D (sky130_fd_sc_hd__dfrtp_2)
+              12.588821   data arrival time
+
+  10.000000   10.000000   clock clk_i (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+  -0.250000    9.750000   clock uncertainty
+   0.000000    9.750000   clock reconvergence pessimism
+               9.750000 ^ _0915_/CLK (sky130_fd_sc_hd__dfrtp_2)
+  -0.268973    9.481028   library setup time
+               9.481028   data required time
+-----------------------------------------------------------------
+               9.481028   data required time
+             -12.588821   data arrival time
+-----------------------------------------------------------------
+              -3.107793   slack (VIOLATED)
+
+

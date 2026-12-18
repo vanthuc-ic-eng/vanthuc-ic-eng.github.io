@@ -1,0 +1,29 @@
+Startpoint: _0987_ (rising edge-triggered flip-flop clocked by clk_i)
+Endpoint: _0987_ (rising edge-triggered flip-flop clocked by clk_i)
+Path Group: clk_i
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _0987_/CLK (sky130_fd_sc_hd__dfrtp_2)
+   0.712398    0.712398 ^ _0987_/Q (sky130_fd_sc_hd__dfrtp_2)
+   0.212330    0.924728 ^ _0858_/X (sky130_fd_sc_hd__mux2_1)
+   0.000000    0.924728 ^ _0987_/D (sky130_fd_sc_hd__dfrtp_2)
+               0.924728   data arrival time
+
+   0.000000    0.000000   clock clk_i (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.250000    0.250000   clock uncertainty
+   0.000000    0.250000   clock reconvergence pessimism
+               0.250000 ^ _0987_/CLK (sky130_fd_sc_hd__dfrtp_2)
+  -0.062179    0.187821   library hold time
+               0.187821   data required time
+-----------------------------------------------------------------
+               0.187821   data required time
+              -0.924728   data arrival time
+-----------------------------------------------------------------
+               0.736907   slack (MET)
+
+

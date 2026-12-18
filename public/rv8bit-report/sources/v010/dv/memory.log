@@ -1,0 +1,10 @@
+$ iverilog -g2012 -s registered_mem_tb -o /workspace/projects/RV8bit/build/dv/memory.vvp -f flist/rtl_synth.f dv/models/registered_mem_tb.sv
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/extend.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+$ vvp /workspace/projects/RV8bit/build/dv/memory.vvp
+PASS registered slave: exactly two stores, RAM[3]=21 RAM[4]=42
+dv/models/registered_mem_tb.sv:43: $finish called at 830 (1s)

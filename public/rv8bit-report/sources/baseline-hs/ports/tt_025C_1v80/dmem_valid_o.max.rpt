@@ -1,0 +1,31 @@
+Startpoint: rst_ni (input port clocked by clk_i)
+Endpoint: dmem_valid_o (output port clocked by clk_i)
+Path Group: clk_i
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk_i (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  2.000000    2.000000 ^ input external delay
+   138    0.492900    2.210186    1.509660    3.509660 ^ rst_ni (in)
+                                                         rst_ni (net)
+                      2.210186    0.000000    3.509660 ^ _0453_/B1 (sky130_fd_sc_hd__o21a_2)
+     3    0.039750    0.223070    0.483475    3.993135 ^ _0453_/X (sky130_fd_sc_hd__o21a_2)
+                                                         dmem_valid_o (net)
+                      0.223070    0.000000    3.993135 ^ dmem_valid_o (out)
+                                              3.993135   data arrival time
+
+                      0.150000   10.000000   10.000000   clock clk_i (rise edge)
+                                  0.000000   10.000000   clock network delay (ideal)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                 -2.000000    7.750000   output external delay
+                                              7.750000   data required time
+---------------------------------------------------------------------------------------------
+                                              7.750000   data required time
+                                             -3.993135   data arrival time
+---------------------------------------------------------------------------------------------
+                                              3.756865   slack (MET)
+
+

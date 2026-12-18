@@ -1,0 +1,43 @@
+$ /usr/bin/python3 scripts/regress.py
+PASS smoke         1 zero     70 inst    290 cycles CPI=4.142857
+PASS smoke         1 one      70 inst    400 cycles CPI=5.714286
+PASS smoke         1 random   70 inst    766 cycles CPI=10.942857
+PASS smoke         1 long     70 inst   3700 cycles CPI=52.857143
+PASS directed     42 zero     20 inst     66 cycles CPI=3.300000
+PASS directed     42 one      20 inst     88 cycles CPI=4.400000
+PASS directed     42 random   20 inst    153 cycles CPI=7.650000
+PASS directed     42 long     20 inst    748 cycles CPI=37.400000
+PASS hazards      42 zero     11 inst     43 cycles CPI=3.909091
+PASS hazards      42 one      11 inst     58 cycles CPI=5.272727
+PASS hazards      42 random   11 inst    101 cycles CPI=9.181818
+PASS hazards      42 long     11 inst    508 cycles CPI=46.181818
+PASS boundary      1 zero     10 inst     38 cycles CPI=3.800000
+PASS boundary      1 one      10 inst     52 cycles CPI=5.200000
+PASS boundary      1 random   10 inst     89 cycles CPI=8.900000
+PASS boundary      1 long     10 inst    472 cycles CPI=47.200000
+PASS offsets      42 zero    256 inst   1024 cycles CPI=4.000000
+PASS offsets      42 one     256 inst   1408 cycles CPI=5.500000
+PASS offsets      42 random  256 inst   2512 cycles CPI=9.812500
+PASS offsets      42 long    256 inst  12928 cycles CPI=50.500000
+PASS alu           1 zero   1024 inst   4096 cycles CPI=4.000000
+PASS alu           1 one    1024 inst   5120 cycles CPI=5.000000
+PASS alu           1 random 1024 inst   8145 cycles CPI=7.954102
+PASS alu           1 long   1024 inst  35840 cycles CPI=35.000000
+PASS mixed         1 zero   1000 inst   3896 cycles CPI=3.896000
+PASS mixed         1 one    1000 inst   5126 cycles CPI=5.126000
+PASS mixed         1 random 1000 inst   8738 cycles CPI=8.738000
+PASS mixed         1 long   1000 inst  42026 cycles CPI=42.026000
+PASS mixed        42 zero   1000 inst   3937 cycles CPI=3.937000
+PASS mixed        42 one    1000 inst   5152 cycles CPI=5.152000
+PASS mixed        42 random 1000 inst   8715 cycles CPI=8.715000
+PASS mixed        42 long   1000 inst  41602 cycles CPI=41.602000
+PASS mixed     72953 zero   1000 inst   3943 cycles CPI=3.943000
+PASS mixed     72953 one    1000 inst   5182 cycles CPI=5.182000
+PASS mixed     72953 random 1000 inst   8950 cycles CPI=8.950000
+PASS mixed     72953 long   1000 inst  42352 cycles CPI=42.352000
+PASS reset        42 zero      4 inst     27 cycles CPI=6.750000
+PASS reset        42 one       4 inst     35 cycles CPI=8.750000
+PASS reset        42 random    4 inst     63 cycles CPI=15.750000
+PASS reset        42 long      4 inst    275 cycles CPI=68.750000
+PASS 40 cases, 17580 instructions, 258664 cycles
+Mandatory bins: 16 opcodes, RAW, control, wrap, offsets, no IF overlap, IF/LB/SB reset

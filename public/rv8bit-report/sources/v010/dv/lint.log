@@ -1,0 +1,1 @@
+$ verilator --lint-only -Wall --top-module riscv_mini -f flist/rtl_synth.f

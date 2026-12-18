@@ -1,0 +1,3 @@
+$ bash scripts/formal.sh
+Warning: Replacing memory \regs with list of registers. See rtl/regfile.sv:19
+SAT proof finished - no model found: SUCCESS!

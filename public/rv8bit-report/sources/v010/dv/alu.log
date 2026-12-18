@@ -1,0 +1,4 @@
+$ iverilog -g2012 -s alu_tb -o /workspace/projects/RV8bit/build/dv/alu.vvp rtl/alu.sv dv/tests/alu_tb.sv
+$ vvp /workspace/projects/RV8bit/build/dv/alu.vvp
+PASS ALU 524288 vectors including default codes
+dv/tests/alu_tb.sv:23: $finish called at 524288 (1s)

@@ -1,0 +1,790 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Startpoint: rst_ni (input port clocked by clk_i)
+Endpoint: _779_ (recovery check against rising-edge clock clk_i)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk_i (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  2.000000    2.000000 ^ input external delay
+     6    0.012179    0.098422    0.063141    2.063142 ^ rst_ni (in)
+                                                         rst_ni (net)
+                      0.098422    0.000000    2.063142 ^ u_datapath.u_rf_rst/A (sky130_fd_sc_hd__buf_2)
+     8    0.014024    0.127171    0.248314    2.311455 ^ u_datapath.u_rf_rst/X (sky130_fd_sc_hd__buf_2)
+                                                         u_datapath.reset_rf_n (net)
+                      0.127171    0.000000    2.311455 ^ u_datapath.u_regfile.g_word[0].u_reset/A (sky130_fd_sc_hd__buf_2)
+     8    0.026104    0.215543    0.327355    2.638810 ^ u_datapath.u_regfile.g_word[0].u_reset/X (sky130_fd_sc_hd__buf_2)
+                                                         u_datapath.u_regfile.g_word[0].reset_n (net)
+                      0.215543    0.000000    2.638810 ^ _779_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                              2.638810   data arrival time
+
+                      0.150000   10.000000   10.000000   clock clk_i (rise edge)
+                                  0.000000   10.000000   clock network delay (ideal)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                              9.750000 ^ _779_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                  0.409428   10.159429   library recovery time
+                                             10.159429   data required time
+---------------------------------------------------------------------------------------------
+                                             10.159429   data required time
+                                             -2.638810   data arrival time
+---------------------------------------------------------------------------------------------
+                                              7.520618   slack (MET)
+
+
+Startpoint: _810_ (rising edge-triggered flip-flop clocked by clk_i)
+Endpoint: _773_ (rising edge-triggered flip-flop clocked by clk_i)
+Path Group: clk_i
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk_i (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                      0.150000    0.000000    0.000000 ^ _810_/CLK (sky130_fd_sc_hd__dfrtp_2)
+     3    0.009840    0.111489    0.881379    0.881379 v _810_/Q (sky130_fd_sc_hd__dfrtp_2)
+                                                         u_datapath.u_regfile.g_bit[7].column[6] (net)
+                      0.111489    0.000000    0.881379 v u_datapath.u_regfile.g_bit[7].g_pair[3].u_read1/A1 (sky130_fd_sc_hd__a22oi_2)
+     1    0.004657    0.219023    0.276319    1.157698 ^ u_datapath.u_regfile.g_bit[7].g_pair[3].u_read1/Y (sky130_fd_sc_hd__a22oi_2)
+                                                         u_datapath.u_regfile.g_bit[7].lo[3] (net)
+                      0.219023    0.000000    1.157698 ^ u_datapath.u_regfile.g_bit[7].u_out1/D (sky130_fd_sc_hd__nand4_2)
+     6    0.022061    0.441160    0.491760    1.649458 v u_datapath.u_regfile.g_bit[7].u_out1/Y (sky130_fd_sc_hd__nand4_2)
+                                                         u_datapath.rd1[7] (net)
+                      0.441160    0.000000    1.649458 v _385_/B2 (sky130_fd_sc_hd__a22o_2)
+     1    0.002139    0.063110    0.550147    2.199605 v _385_/X (sky130_fd_sc_hd__a22o_2)
+                                                         _142_ (net)
+                      0.063110    0.000000    2.199605 v _386_/C1 (sky130_fd_sc_hd__a221o_2)
+     1    0.001309    0.078389    0.539342    2.738947 v _386_/X (sky130_fd_sc_hd__a221o_2)
+                                                         _143_ (net)
+                      0.078389    0.000000    2.738947 v _394_/A_N (sky130_fd_sc_hd__and3b_2)
+     1    0.002554    0.080116    0.453658    3.192605 ^ _394_/X (sky130_fd_sc_hd__and3b_2)
+                                                         _151_ (net)
+                      0.080116    0.000000    3.192605 ^ _395_/A2 (sky130_fd_sc_hd__o21a_2)
+     4    0.007122    0.092226    0.253185    3.445790 ^ _395_/X (sky130_fd_sc_hd__o21a_2)
+                                                         redirect (net)
+                      0.092226    0.000000    3.445790 ^ _407_/A_N (sky130_fd_sc_hd__and3b_2)
+     1    0.002318    0.070271    0.418899    3.864690 v _407_/X (sky130_fd_sc_hd__and3b_2)
+                                                         u_controller.allow_if (net)
+                      0.070271    0.000000    3.864690 v u_controller.u_iv/A (sky130_fd_sc_hd__buf_4)
+     2    0.034795    0.107481    0.306274    4.170964 v u_controller.u_iv/X (sky130_fd_sc_hd__buf_4)
+                                                         imem_valid_o (net)
+                      0.107481    0.000000    4.170964 v _396_/B (sky130_fd_sc_hd__and2_2)
+     8    0.013288    0.117400    0.470883    4.641847 v _396_/X (sky130_fd_sc_hd__and2_2)
+                                                         i_fire (net)
+                      0.117400    0.000000    4.641847 v _506_/B (sky130_fd_sc_hd__or2_2)
+     7    0.022593    0.211671    0.778999    5.420845 v _506_/X (sky130_fd_sc_hd__or2_2)
+                                                         _204_ (net)
+                      0.211671    0.000000    5.420845 v _518_/B1 (sky130_fd_sc_hd__o21a_2)
+     2    0.004106    0.066962    0.282829    5.703674 v _518_/X (sky130_fd_sc_hd__o21a_2)
+                                                         _212_ (net)
+                      0.066962    0.000000    5.703674 v _519_/B1 (sky130_fd_sc_hd__o21a_2)
+     3    0.005678    0.076049    0.222630    5.926304 v _519_/X (sky130_fd_sc_hd__o21a_2)
+                                                         _213_ (net)
+                      0.076049    0.000000    5.926304 v _522_/B1 (sky130_fd_sc_hd__o21a_2)
+     3    0.008083    0.086175    0.238446    6.164750 v _522_/X (sky130_fd_sc_hd__o21a_2)
+                                                         _215_ (net)
+                      0.086175    0.000000    6.164750 v _525_/B1 (sky130_fd_sc_hd__o21ai_2)
+     2    0.005835    0.194464    0.105219    6.269969 ^ _525_/Y (sky130_fd_sc_hd__o21ai_2)
+                                                         _217_ (net)
+                      0.194464    0.000000    6.269969 ^ _529_/S (sky130_fd_sc_hd__mux2_1)
+     1    0.001838    0.102505    0.726843    6.996811 v _529_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _047_ (net)
+                      0.102505    0.000000    6.996811 v _773_/D (sky130_fd_sc_hd__dfrtp_2)
+                                              6.996811   data arrival time
+
+                      0.150000   10.000000   10.000000   clock clk_i (rise edge)
+                                  0.000000   10.000000   clock network delay (ideal)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                              9.750000 ^ _773_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                 -0.268849    9.481152   library setup time
+                                              9.481152   data required time
+---------------------------------------------------------------------------------------------
+                                              9.481152   data required time
+                                             -6.996811   data arrival time
+---------------------------------------------------------------------------------------------
+                                              2.484340   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 643 unannotated drivers.
+ clk_i
+ dmem_rdata_i[0]
+ dmem_rdata_i[1]
+ dmem_rdata_i[2]
+ dmem_rdata_i[3]
+ dmem_rdata_i[4]
+ dmem_rdata_i[5]
+ dmem_rdata_i[6]
+ dmem_rdata_i[7]
+ dmem_ready_i
+ imem_rdata_i[0]
+ imem_rdata_i[10]
+ imem_rdata_i[11]
+ imem_rdata_i[12]
+ imem_rdata_i[13]
+ imem_rdata_i[14]
+ imem_rdata_i[15]
+ imem_rdata_i[1]
+ imem_rdata_i[2]
+ imem_rdata_i[3]
+ imem_rdata_i[4]
+ imem_rdata_i[5]
+ imem_rdata_i[6]
+ imem_rdata_i[7]
+ imem_rdata_i[8]
+ imem_rdata_i[9]
+ imem_ready_i
+ rst_ni
+ _361_/Y
+ _362_/Y
+ _363_/Y
+ _364_/Y
+ _365_/Y
+ _366_/Y
+ _367_/Y
+ _368_/Y
+ _369_/Y
+ _370_/Y
+ _371_/Y
+ _372_/Y
+ _373_/Y
+ _374_/Y
+ _375_/Y
+ _376_/Y
+ _377_/Y
+ _378_/Y
+ _379_/Y
+ _380_/Y
+ _381_/X
+ _382_/X
+ _383_/Y
+ _384_/Y
+ _385_/X
+ _386_/X
+ _387_/Y
+ _388_/X
+ _389_/X
+ _390_/Y
+ _391_/X
+ _392_/Y
+ _393_/X
+ _394_/X
+ _395_/X
+ _396_/X
+ _397_/X
+ _398_/X
+ _399_/X
+ _400_/X
+ _401_/Y
+ _402_/X
+ _403_/X
+ _404_/Y
+ _405_/X
+ _406_/X
+ _407_/X
+ _408_/Y
+ _409_/Y
+ _410_/Y
+ _411_/X
+ _412_/Y
+ _413_/X
+ _414_/Y
+ _415_/Y
+ _416_/X
+ _417_/Y
+ _418_/X
+ _419_/X
+ _420_/Y
+ _421_/X
+ _422_/X
+ _423_/Y
+ _424_/X
+ _425_/X
+ _426_/X
+ _427_/X
+ _428_/X
+ _429_/X
+ _430_/X
+ _431_/X
+ _432_/X
+ _433_/X
+ _434_/X
+ _435_/X
+ _436_/X
+ _437_/X
+ _438_/X
+ _439_/X
+ _440_/X
+ _441_/X
+ _442_/X
+ _443_/X
+ _444_/X
+ _445_/Y
+ _446_/Y
+ _447_/X
+ _448_/Y
+ _449_/X
+ _450_/Y
+ _451_/X
+ _452_/Y
+ _453_/Y
+ _454_/Y
+ _455_/Y
+ _456_/X
+ _457_/Y
+ _458_/Y
+ _459_/X
+ _460_/Y
+ _461_/X
+ _462_/Y
+ _463_/Y
+ _464_/X
+ _465_/Y
+ _466_/X
+ _467_/Y
+ _468_/Y
+ _469_/X
+ _470_/Y
+ _471_/X
+ _472_/Y
+ _473_/Y
+ _474_/X
+ _475_/Y
+ _476_/X
+ _477_/X
+ _478_/Y
+ _479_/X
+ _480_/X
+ _481_/X
+ _482_/X
+ _483_/X
+ _484_/X
+ _485_/Y
+ _486_/X
+ _487_/X
+ _488_/X
+ _489_/X
+ _490_/X
+ _491_/X
+ _492_/X
+ _493_/X
+ _494_/X
+ _495_/Y
+ _496_/Y
+ _497_/X
+ _498_/X
+ _499_/X
+ _500_/X
+ _501_/X
+ _502_/X
+ _503_/X
+ _504_/X
+ _505_/X
+ _506_/X
+ _507_/Y
+ _508_/X
+ _509_/X
+ _510_/X
+ _511_/X
+ _512_/X
+ _513_/Y
+ _514_/X
+ _515_/X
+ _516_/X
+ _517_/Y
+ _518_/X
+ _519_/X
+ _520_/Y
+ _521_/X
+ _522_/X
+ _523_/Y
+ _524_/X
+ _525_/Y
+ _526_/X
+ _527_/X
+ _528_/X
+ _529_/X
+ _530_/X
+ _531_/X
+ _532_/X
+ _533_/X
+ _534_/X
+ _535_/Y
+ _536_/X
+ _537_/Y
+ _538_/X
+ _539_/X
+ _540_/Y
+ _541_/X
+ _542_/X
+ _543_/Y
+ _544_/Y
+ _545_/Y
+ _546_/X
+ _547_/X
+ _548_/X
+ _549_/X
+ _550_/X
+ _551_/Y
+ _552_/X
+ _553_/X
+ _554_/X
+ _555_/Y
+ _556_/Y
+ _557_/X
+ _558_/X
+ _559_/X
+ _560_/Y
+ _561_/X
+ _562_/X
+ _563_/Y
+ _564_/X
+ _565_/X
+ _566_/X
+ _567_/X
+ _568_/Y
+ _569_/X
+ _570_/Y
+ _571_/X
+ _572_/X
+ _573_/X
+ _574_/Y
+ _575_/Y
+ _576_/Y
+ _577_/Y
+ _578_/Y
+ _579_/Y
+ _580_/Y
+ _581_/X
+ _582_/Y
+ _583_/X
+ _584_/X
+ _585_/X
+ _586_/X
+ _587_/X
+ _588_/X
+ _589_/X
+ _590_/X
+ _591_/X
+ _592_/X
+ _593_/Y
+ _594_/X
+ _595_/X
+ _596_/X
+ _597_/X
+ _598_/X
+ _599_/X
+ _600_/Y
+ _601_/Y
+ _602_/X
+ _603_/X
+ _604_/X
+ _605_/X
+ _606_/Y
+ _607_/Y
+ _608_/X
+ _609_/X
+ _610_/X
+ _611_/X
+ _612_/X
+ _613_/Y
+ _614_/X
+ _615_/X
+ _616_/X
+ _617_/X
+ _618_/X
+ _619_/Y
+ _620_/X
+ _621_/X
+ _622_/X
+ _623_/X
+ _624_/X
+ _625_/Y
+ _626_/X
+ _627_/X
+ _628_/X
+ _629_/X
+ _630_/X
+ _631_/X
+ _632_/X
+ _633_/X
+ _634_/X
+ _635_/X
+ _636_/X
+ _637_/X
+ _638_/X
+ _639_/X
+ _640_/X
+ _641_/X
+ _642_/X
+ _643_/X
+ _644_/X
+ _645_/X
+ _646_/X
+ _647_/X
+ _648_/X
+ _649_/X
+ _650_/X
+ _651_/X
+ _652_/X
+ _653_/X
+ _654_/X
+ _655_/X
+ _656_/X
+ _657_/X
+ _658_/X
+ _659_/X
+ _660_/X
+ _661_/X
+ _662_/X
+ _663_/X
+ _664_/X
+ _665_/X
+ _666_/X
+ _667_/X
+ _668_/X
+ _669_/X
+ _670_/X
+ _671_/X
+ _672_/X
+ _673_/X
+ _674_/X
+ _675_/X
+ _676_/X
+ _677_/X
+ _678_/X
+ _679_/X
+ _680_/X
+ _681_/X
+ _682_/X
+ _683_/X
+ _684_/X
+ _685_/X
+ _686_/Y
+ _687_/Y
+ _688_/Y
+ _689_/X
+ _690_/Y
+ _691_/X
+ _692_/Y
+ _693_/X
+ _694_/X
+ _695_/X
+ _696_/X
+ _697_/X
+ _698_/Y
+ _699_/Y
+ _700_/X
+ _701_/Y
+ _702_/X
+ _703_/X
+ _704_/Y
+ _705_/X
+ _706_/Y
+ _707_/X
+ _708_/X
+ _709_/X
+ _710_/X
+ _711_/X
+ _712_/X
+ _713_/Y
+ _714_/Y
+ _715_/X
+ _716_/Y
+ _717_/X
+ _718_/X
+ _719_/X
+ _720_/Y
+ _721_/X
+ _722_/Y
+ _723_/X
+ _724_/Y
+ _725_/X
+ _726_/X
+ _727_/X
+ _728_/X
+ _729_/Y
+ _730_/X
+ _731_/Y
+ _732_/X
+ _733_/Y
+ _734_/X
+ _735_/X
+ _736_/X
+ _737_/X
+ _738_/Y
+ _739_/Y
+ _740_/X
+ _741_/X
+ _742_/X
+ _743_/Q
+ _744_/Q
+ _745_/Q
+ _746_/Q
+ _747_/Q
+ _748_/Q
+ _749_/Q
+ _750_/Q
+ _751_/Q
+ _752_/Q
+ _753_/Q
+ _754_/Q
+ _755_/Q
+ _756_/Q
+ _757_/Q
+ _758_/Q
+ _759_/Q
+ _760_/Q
+ _761_/Q
+ _762_/Q
+ _763_/Q
+ _764_/Q
+ _765_/Q
+ _766_/Q
+ _767_/Q
+ _768_/Q
+ _769_/Q
+ _770_/Q
+ _771_/Q
+ _772_/Q
+ _773_/Q
+ _774_/Q
+ _775_/Q
+ _776_/Q
+ _777_/Q
+ _778_/Q
+ _779_/Q
+ _780_/Q
+ _781_/Q
+ _782_/Q
+ _783_/Q
+ _784_/Q
+ _785_/Q
+ _786_/Q
+ _787_/Q
+ _788_/Q
+ _789_/Q
+ _790_/Q
+ _791_/Q
+ _792_/Q
+ _793_/Q
+ _794_/Q
+ _795_/Q
+ _796_/Q
+ _797_/Q
+ _798_/Q
+ _799_/Q
+ _800_/Q
+ _801_/Q
+ _802_/Q
+ _803_/Q
+ _804_/Q
+ _805_/Q
+ _806_/Q
+ _807_/Q
+ _808_/Q
+ _809_/Q
+ _810_/Q
+ _811_/Q
+ _812_/Q
+ _813_/Q
+ _814_/Q
+ _815_/Q
+ _816_/Q
+ _817_/Q
+ _818_/Q
+ _819_/Q
+ _820_/Q
+ _821_/Q
+ _822_/Q
+ _823_/Q
+ _824_/Q
+ _825_/Q
+ _826_/Q
+ _827_/Q
+ _828_/Q
+ _829_/Q
+ _830_/Q
+ _831_/Q
+ _832_/Q
+ _833_/Q
+ _834_/Q
+ _835_/Q
+ _836_/Q
+ _837_/Q
+ _838_/Q
+ _839_/Q
+ _840_/Q
+ _841_/Q
+ _842_/Q
+ _843_/Q
+ _844_/Q
+ _845_/Q
+ _846_/Q
+ _847_/Q
+ _848_/Q
+ _849_/Q
+ _850_/Q
+ _851_/Q
+ _852_/Q
+ _853_/Q
+ u_controller.u_alu/X
+ u_controller.u_ctl/X
+ u_controller.u_iv/X
+ u_datapath.g_addr\[0\].u_addr/X
+ u_datapath.g_addr\[1\].u_addr/X
+ u_datapath.g_addr\[2\].u_addr/X
+ u_datapath.g_addr\[3\].u_addr/X
+ u_datapath.g_addr\[4\].u_addr/X
+ u_datapath.g_addr\[5\].u_addr/X
+ u_datapath.g_addr\[6\].u_addr/X
+ u_datapath.g_addr\[7\].u_addr/X
+ u_datapath.g_capture\[0\].u_capture/X
+ u_datapath.g_capture\[1\].u_capture/X
+ u_datapath.g_capture\[2\].u_capture/X
+ u_datapath.g_capture\[3\].u_capture/X
+ u_datapath.g_dest\[0\].u_data/X
+ u_datapath.g_dest\[1\].u_data/X
+ u_datapath.g_dest\[2\].u_data/X
+ u_datapath.u_bsel/X
+ u_datapath.u_mem_en/X
+ u_datapath.u_pc_rst/X
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[0\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[0\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[0\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[1\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[1\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[1\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[2\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[2\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[2\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[3\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[3\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[3\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[4\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[4\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[4\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[5\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[5\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[5\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[6\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[6\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[6\].u_out2/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[0\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[0\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[1\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[1\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[2\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[2\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[3\].u_read1/Y
+ u_datapath.u_regfile.g_bit\[7\].g_pair\[3\].u_read2/Y
+ u_datapath.u_regfile.g_bit\[7\].u_out1/Y
+ u_datapath.u_regfile.g_bit\[7\].u_out2/Y
+ u_datapath.u_regfile.g_word\[0\].u_reset/X
+ u_datapath.u_regfile.g_word\[0\].u_we/X
+ u_datapath.u_regfile.g_word\[1\].u_reset/X
+ u_datapath.u_regfile.g_word\[1\].u_we/X
+ u_datapath.u_regfile.g_word\[2\].u_reset/X
+ u_datapath.u_regfile.g_word\[2\].u_we/X
+ u_datapath.u_regfile.g_word\[3\].u_reset/X
+ u_datapath.u_regfile.g_word\[3\].u_we/X
+ u_datapath.u_regfile.g_word\[4\].u_reset/X
+ u_datapath.u_regfile.g_word\[4\].u_we/X
+ u_datapath.u_regfile.g_word\[5\].u_reset/X
+ u_datapath.u_regfile.g_word\[5\].u_we/X
+ u_datapath.u_regfile.g_word\[6\].u_reset/X
+ u_datapath.u_regfile.g_word\[6\].u_we/X
+ u_datapath.u_regfile.g_word\[7\].u_reset/X
+ u_datapath.u_regfile.g_word\[7\].u_we/X
+ u_datapath.u_rf_rst/X
+ u_datapath.u_steer/X
+ u_datapath.u_steer2/X
+ u_datapath.u_store_en/X
+ u_datapath.u_wb/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
