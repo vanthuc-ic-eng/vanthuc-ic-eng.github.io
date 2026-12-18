@@ -391,5 +391,239 @@
     "description": "EMPTY, EXECUTE and MEMORY phases with valid/ready transitions.",
     "width": 4800,
     "height": 2640
+  },
+  "frontend-v010-01-pipeline-hazard": {
+    "file": "images/frontend/v0.1.0/01-pipeline-hazard.png",
+    "source": "RV8bit_WEB_IMAGES/images/frontend/v0.1.0/01-pipeline-hazard.png",
+    "label": "Pipeline hazard verification waveform.",
+    "group": "v0.1.0 pipeline",
+    "description": "v0.1.0 hazard verification",
+    "width": 1920,
+    "height": 521
+  },
+  "manual-pd-01-floorplan-rows": {
+    "file": "images/manual-pd/01-floorplan-rows.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/01-floorplan-rows.png",
+    "label": "Floorplan — Die, core and standard-cell rows.",
+    "group": "v0.1.0 manual PD",
+    "description": "Die and core before logic placement.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-02-pin-placement": {
+    "file": "images/manual-pd/02-pin-placement.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/02-pin-placement.png",
+    "label": "I/O pin placement along the die boundary.",
+    "group": "v0.1.0 manual PD",
+    "description": "IMEM, DMEM, clock and reset pin placement.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-03-tapcell-endcap": {
+    "file": "images/manual-pd/03-tapcell-endcap.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/03-tapcell-endcap.png",
+    "label": "Tapcell and endcap insertion.",
+    "group": "v0.1.0 manual PD",
+    "description": "Physical-only cells inserted before PDN.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-04-pdn": {
+    "file": "images/manual-pd/04-pdn.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/04-pdn.png",
+    "label": "Power distribution network — Metal rails and straps.",
+    "group": "v0.1.0 manual PD",
+    "description": "met1 rails, met4 vertical straps and met5 horizontal straps.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-05-global-placement-pdn": {
+    "file": "images/manual-pd/05-global-placement-pdn.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/05-global-placement-pdn.png",
+    "label": "Global placement with the power distribution network.",
+    "group": "v0.1.0 manual PD",
+    "description": "Placed logic viewed with the power grid.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-06-global-placement-cells": {
+    "file": "images/manual-pd/06-global-placement-cells.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/06-global-placement-cells.png",
+    "label": "Standard-cell distribution after global placement.",
+    "group": "v0.1.0 manual PD",
+    "description": "Placed cells with metal layers hidden.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-07-detailed-placement": {
+    "file": "images/manual-pd/07-detailed-placement.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/07-detailed-placement.png",
+    "label": "Detailed placement and standard-cell legalization.",
+    "group": "v0.1.0 manual PD",
+    "description": "Detailed placement view; legality is checked in the run log.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-08-placement-groups": {
+    "file": "images/manual-pd/08-placement-groups.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/08-placement-groups.png",
+    "label": "Functional placement groups.",
+    "group": "v0.1.0 manual PD",
+    "description": "RF, ALU_WB and CTL regions are defined in pd/placement.tcl.",
+    "width": 1432,
+    "height": 990
+  },
+  "manual-pd-09-placement-density": {
+    "file": "images/manual-pd/09-placement-density.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/09-placement-density.png",
+    "label": "Placement density heatmap.",
+    "group": "v0.1.0 manual PD",
+    "description": "Spatial density of standard cells.",
+    "width": 1437,
+    "height": 990
+  },
+  "manual-pd-10-cts-clock-tree": {
+    "file": "images/manual-pd/10-cts-clock-tree.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/10-cts-clock-tree.png",
+    "label": "Synthesized clock tree and clock-buffer distribution.",
+    "group": "v0.1.0 manual PD",
+    "description": "Pre-route Clock Tree Viewer for clk_i.",
+    "width": 1918,
+    "height": 990
+  },
+  "manual-pd-11-routing-congestion": {
+    "file": "images/manual-pd/11-routing-congestion.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/11-routing-congestion.png",
+    "label": "Global routing congestion heatmap.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routing-resource usage; overflow is reported by global_route.log.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-12-detailed-routing": {
+    "file": "images/manual-pd/12-detailed-routing.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/12-detailed-routing.png",
+    "label": "Complete detailed-routing layout.",
+    "group": "v0.1.0 manual PD",
+    "description": "Experimental manual PD result; no physical signoff claimed.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-13-routing-met1": {
+    "file": "images/manual-pd/13-routing-met1.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/13-routing-met1.png",
+    "label": "Detailed routing — Metal 1.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed geometry on met1.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-14-routing-met2": {
+    "file": "images/manual-pd/14-routing-met2.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/14-routing-met2.png",
+    "label": "Detailed routing — Metal 2.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed geometry on met2.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-15-routing-met3": {
+    "file": "images/manual-pd/15-routing-met3.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/15-routing-met3.png",
+    "label": "Detailed routing — Metal 3.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed geometry on met3.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-16-routing-met4": {
+    "file": "images/manual-pd/16-routing-met4.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/16-routing-met4.png",
+    "label": "Detailed routing — Metal 4.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed geometry on met4.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-17-routing-met5": {
+    "file": "images/manual-pd/17-routing-met5.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/17-routing-met5.png",
+    "label": "Detailed routing — Metal 5.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed geometry on met5.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-18-routing-closeup": {
+    "file": "images/manual-pd/18-routing-closeup.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/18-routing-closeup.png",
+    "label": "Magnified view of routed interconnects and vias.",
+    "group": "v0.1.0 manual PD",
+    "description": "Local wire and via geometry.",
+    "width": 1438,
+    "height": 990
+  },
+  "manual-pd-19-post-route-setup": {
+    "file": "images/manual-pd/19-post-route-setup.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/19-post-route-setup.png",
+    "label": "Post-route critical setup timing path.",
+    "group": "v0.1.0 manual PD",
+    "description": "Displayed setup path; worst timing is sourced from the route reports.",
+    "width": 1920,
+    "height": 966
+  },
+  "manual-pd-20-post-route-hold": {
+    "file": "images/manual-pd/20-post-route-hold.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/20-post-route-hold.png",
+    "label": "Post-route critical hold timing path.",
+    "group": "v0.1.0 manual PD",
+    "description": "Displayed hold path; worst timing is sourced from the route reports.",
+    "width": 1920,
+    "height": 966
+  },
+  "manual-pd-21-post-route-clock-ff": {
+    "file": "images/manual-pd/21-post-route-clock-ff.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/21-post-route-clock-ff.png",
+    "label": "Post-route propagated clock tree — FF corner.",
+    "group": "v0.1.0 manual PD",
+    "description": "Routed clock tree viewed at the FF corner.",
+    "width": 1920,
+    "height": 966
+  },
+  "manual-pd-22-post-route-power-density": {
+    "file": "images/manual-pd/22-post-route-power-density.png",
+    "source": "RV8bit_WEB_IMAGES/images/manual-pd/22-post-route-power-density.png",
+    "label": "Post-route spatial power density heatmap.",
+    "group": "v0.1.0 manual PD",
+    "description": "Qualitative distribution; the image has no numeric legend.",
+    "width": 1439,
+    "height": 975
+  },
+  "02_pipeline_execution": {
+    "file": "images/frontend/v0.1.0/02-pipeline-execution.png",
+    "source": "Screenshot from 2026-12-18 21-32-34.png",
+    "label": "Pipeline execution waveform.",
+    "group": "v0.1.0 pipeline simulation",
+    "description": "IF/X valid and retirement sequencing. GTKWave view of pipeline_execution.vcd",
+    "width": 1917,
+    "height": 410
+  },
+  "03_memory_handshake": {
+    "file": "images/frontend/v0.1.0/03-memory-handshake.png",
+    "source": "Screenshot from 2026-12-18 21-40-18.png",
+    "label": "Memory handshake waveform.",
+    "group": "v0.1.0 pipeline simulation",
+    "description": "DMEM valid/ready, load/store and writeback activity. GTKWave view of pipeline_memory.vcd",
+    "width": 1920,
+    "height": 521
+  },
+  "04_branch_jump": {
+    "file": "images/frontend/v0.1.0/04-branch-jump.png",
+    "source": "Screenshot from 2026-12-18 21-44-03.png",
+    "label": "Branch and jump waveform.",
+    "group": "v0.1.0 pipeline simulation",
+    "description": "Branch, jump and redirect activity. GTKWave view of pipeline_branch.vcd",
+    "width": 1920,
+    "height": 521
   }
 }
