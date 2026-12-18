@@ -31,7 +31,7 @@
     "source": "Screenshot from 2026-12-15 12-53-30.png",
     "label": "Original RTL simulation waveform",
     "group": "Original baseline",
-    "description": "Captured RTL waveform; signal sequence for discussion.",
+    "description": "Historical baseline RTL capture. The HS regression results are reported separately.",
     "width": 1632,
     "height": 389
   },
@@ -65,7 +65,7 @@
   "baseline-setup": {
     "file": "images/baseline-setup.webp",
     "source": "Screenshot from 2026-12-15 12-59-35.png",
-    "label": "Original setup-path report \u2014 part 1",
+    "label": "Original setup-path report — part 1",
     "group": "Original baseline",
     "description": "OpenSTA path evidence; consult source report for exact full path.",
     "width": 643,
@@ -74,7 +74,7 @@
   "baseline-setup2": {
     "file": "images/baseline-setup2.webp",
     "source": "Screenshot from 2026-12-15 12-59-43.png",
-    "label": "Original setup-path report \u2014 continuation",
+    "label": "Original setup-path report — continuation",
     "group": "Original baseline",
     "description": "Continuation of original setup-path screenshot.",
     "width": 643,
@@ -254,7 +254,7 @@
   "sdf-detail": {
     "file": "images/sdf-detail.webp",
     "source": "Screenshot from 2026-12-15 14-04-29.webp",
-    "label": "Post-layout SDF waveform \u2014 detail",
+    "label": "Post-layout SDF waveform — detail",
     "group": "Verification",
     "description": "Eight core-interface signals, close view of memory transactions.",
     "width": 1920,
@@ -263,7 +263,7 @@
   "sdf-overview": {
     "file": "images/sdf-overview.webp",
     "source": "Screenshot from 2026-12-15 14-04-06.webp",
-    "label": "Post-layout SDF waveform \u2014 sequence",
+    "label": "Post-layout SDF waveform — sequence",
     "group": "Verification",
     "description": "Longer time window showing repeated memory transactions.",
     "width": 1920,
@@ -307,7 +307,7 @@
   },
   "selected-controller": {
     "file": "images/rv8bit-v027-pipeline-controller.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 2",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 2",
     "label": "v0.2.7 Pipeline controller",
     "group": "Selected architecture",
     "description": "Opcode, immediate and ALU decoders; operand and write-back selection; two-bit state register and phase/commit logic.",
@@ -318,7 +318,7 @@
   },
   "selected-moore": {
     "file": "images/rv8bit-v027-moore-fsm.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 1",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 1",
     "label": "v0.2.7 Expanded Moore state diagram",
     "group": "Selected architecture",
     "description": "Instruction-class and branch-result expansion of the pipeline phases. Only valid_q and mem_pending_q are stored by the controller; the additional nodes are not additional hardware state bits or cycles.",
@@ -329,7 +329,7 @@
   },
   "selected-rtl-fsm": {
     "file": "images/rv8bit-v027-rtl-state-transitions.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 3",
+    "source": "RV8bit-v0.2.7-Control(1).pdf — page 3",
     "label": "v0.2.7 RTL state transitions and control at the rising edge",
     "group": "Selected architecture",
     "description": "Three reachable phases: 00 fill/bubble, 10 execute and 11 memory. State 01 is unreachable. A redirect invalidates the captured sequential instruction.",
@@ -404,200 +404,224 @@
   "manual-pd-01-floorplan-rows": {
     "file": "images/manual-pd/01-floorplan-rows.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/01-floorplan-rows.png",
-    "label": "Floorplan \u2014 Die, core and standard-cell rows.",
+    "label": "Floorplan — Die, core and standard-cell rows.",
     "group": "v0.1.0 manual PD",
-    "description": "Die and core before logic placement.",
+    "description": "47 standard-cell rows before placement.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "23457c37668a863b272060d0b3fc0ff72c7a22941827754f2f6b30703a3019bc"
   },
   "manual-pd-02-pin-placement": {
     "file": "images/manual-pd/02-pin-placement.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/02-pin-placement.png",
     "label": "I/O pin placement along the die boundary.",
     "group": "v0.1.0 manual PD",
-    "description": "IMEM, DMEM, clock and reset pin placement.",
+    "description": "55 I/O pins along the die boundary.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "333a0a779e3e7202ba84a12c37c14fc220150e3e1ee833541ff4680761e52f0f"
   },
   "manual-pd-03-tapcell-endcap": {
     "file": "images/manual-pd/03-tapcell-endcap.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/03-tapcell-endcap.png",
     "label": "Tapcell and endcap insertion.",
     "group": "v0.1.0 manual PD",
-    "description": "Physical-only cells inserted before PDN.",
+    "description": "220 tapcells and 94 row endcaps.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "9c98bfdca8fc1066c06b398d007078e25e9c8fb79acf561fa4ac217992962e3b"
   },
   "manual-pd-04-pdn": {
     "file": "images/manual-pd/04-pdn.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/04-pdn.png",
-    "label": "Power distribution network \u2014 Metal rails and straps.",
+    "label": "Power distribution network — Metal rails and straps.",
     "group": "v0.1.0 manual PD",
-    "description": "met1 rails, met4 vertical straps and met5 horizontal straps.",
+    "description": "met1 rails connect to vertical met4 and horizontal met5 straps.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "53642e8efeb6aee79f1181c2ef700661ebc549f6eeedb1c1bd6d2fc9aed5b2bc"
   },
   "manual-pd-05-global-placement-pdn": {
     "file": "images/manual-pd/05-global-placement-pdn.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/05-global-placement-pdn.png",
     "label": "Global placement with the power distribution network.",
     "group": "v0.1.0 manual PD",
-    "description": "Placed logic viewed with the power grid.",
+    "description": "Placement with the power grid visible.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "03bd5d5ce09519373c58ffb942a8fbd2f0287606dbba05290dde815fdd0bd7a3"
   },
   "manual-pd-06-global-placement-cells": {
     "file": "images/manual-pd/06-global-placement-cells.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/06-global-placement-cells.png",
     "label": "Standard-cell distribution after global placement.",
     "group": "v0.1.0 manual PD",
-    "description": "Placed cells with metal layers hidden.",
+    "description": "615 movable instances.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "174588e938d03ad4e68049ebaafb0746037ce6caf42ab95788c82ea4ed5a5695"
   },
   "manual-pd-07-detailed-placement": {
     "file": "images/manual-pd/07-detailed-placement.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/07-detailed-placement.png",
     "label": "Detailed placement and standard-cell legalization.",
     "group": "v0.1.0 manual PD",
-    "description": "Detailed placement view; legality is checked in the run log.",
+    "description": "Legalized placement · HPWL 30,967.5 µm.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "4316dd6f88134fc3eb8c7fb2363b1950a93ce6b947133587909d96b0055a58a0"
   },
   "manual-pd-08-placement-groups": {
     "file": "images/manual-pd/08-placement-groups.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/08-placement-groups.png",
     "label": "Functional placement groups.",
     "group": "v0.1.0 manual PD",
-    "description": "RF, ALU_WB and CTL regions are defined in pd/placement.tcl.",
+    "description": "RF 224 · ALU_WB 94 · CTL 65 cells.",
     "width": 1432,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "0395c246105169c6f024415c1174e6520c31b20df5ff94b606439ce1df88dbed"
   },
   "manual-pd-09-placement-density": {
     "file": "images/manual-pd/09-placement-density.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/09-placement-density.png",
     "label": "Placement density heatmap.",
     "group": "v0.1.0 manual PD",
-    "description": "Spatial density of standard cells.",
+    "description": "Standard-cell density map. Placement target 55%.",
     "width": 1437,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "35a9034bd8c778bc642b6e60f6a4db3135d0e41f9043190dede625e72a281e97"
   },
   "manual-pd-10-cts-clock-tree": {
     "file": "images/manual-pd/10-cts-clock-tree.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/10-cts-clock-tree.png",
     "label": "Synthesized clock tree and clock-buffer distribution.",
     "group": "v0.1.0 manual PD",
-    "description": "Pre-route Clock Tree Viewer for clk_i.",
+    "description": "9 inserted clock buffers drive 111 sinks.",
     "width": 1918,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "e423ba2e79918609942847dbb50d2bd6d8e76c967fe7d829a7de692e84cd45a7"
   },
   "manual-pd-11-routing-congestion": {
     "file": "images/manual-pd/11-routing-congestion.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/11-routing-congestion.png",
     "label": "Global routing congestion heatmap.",
     "group": "v0.1.0 manual PD",
-    "description": "Routing-resource usage; overflow is reported by global_route.log.",
+    "description": "44.25% routing resource usage · 0 total overflow.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "7b9208a83f3f32ee55c7b50254fd11e61e7d94f413ab0db0cc92a8f6bb26cf53"
   },
   "manual-pd-12-detailed-routing": {
     "file": "images/manual-pd/12-detailed-routing.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/12-detailed-routing.png",
     "label": "Complete detailed-routing layout.",
     "group": "v0.1.0 manual PD",
-    "description": "Experimental manual PD result; no physical signoff claimed.",
+    "description": "38,014 µm final routed wirelength.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "d32931e1a31209bc38def37476a60b7e8e322304eeaf86a6922d9e32b62d4d3d"
   },
   "manual-pd-13-routing-met1": {
     "file": "images/manual-pd/13-routing-met1.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/13-routing-met1.png",
-    "label": "Detailed routing \u2014 Metal 1.",
+    "label": "Detailed routing — Metal 1.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed geometry on met1.",
+    "description": "met1 · 11,849 µm routed on this layer.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "30d52e1f6a9cfa8d80080b3b2d811433e2849ae3332b785752146db6c9c3f3e2"
   },
   "manual-pd-14-routing-met2": {
     "file": "images/manual-pd/14-routing-met2.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/14-routing-met2.png",
-    "label": "Detailed routing \u2014 Metal 2.",
+    "label": "Detailed routing — Metal 2.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed geometry on met2.",
+    "description": "met2 · 14,224 µm routed on this layer.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "ddc88ad7658be92d37037567a25fbba039933290bcb43280fddcd4c84d9e62fd"
   },
   "manual-pd-15-routing-met3": {
     "file": "images/manual-pd/15-routing-met3.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/15-routing-met3.png",
-    "label": "Detailed routing \u2014 Metal 3.",
+    "label": "Detailed routing — Metal 3.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed geometry on met3.",
+    "description": "met3 · 8,358 µm routed on this layer.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "bcf466c2da24a098b8d7ad5a3e1bf7b4f71cb6d7e3c9826477d6fd541ca45980"
   },
   "manual-pd-16-routing-met4": {
     "file": "images/manual-pd/16-routing-met4.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/16-routing-met4.png",
-    "label": "Detailed routing \u2014 Metal 4.",
+    "label": "Detailed routing — Metal 4.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed geometry on met4.",
+    "description": "met4 · 3,115 µm routed on this layer.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "727e16057f332737d9639dc2c9addf0cfd79ae4e5175a912834e5b6132b89bee"
   },
   "manual-pd-17-routing-met5": {
     "file": "images/manual-pd/17-routing-met5.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/17-routing-met5.png",
-    "label": "Detailed routing \u2014 Metal 5.",
+    "label": "Detailed routing — Metal 5.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed geometry on met5.",
+    "description": "met5 · 465 µm routed on this layer.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "af0d14e3cc7090b28a89cfb66cf274c33cc6c5a0bef2c37eaa20ad5f189e800b"
   },
   "manual-pd-18-routing-closeup": {
     "file": "images/manual-pd/18-routing-closeup.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/18-routing-closeup.png",
     "label": "Magnified view of routed interconnects and vias.",
     "group": "v0.1.0 manual PD",
-    "description": "Local wire and via geometry.",
+    "description": "Local interconnect detail · 6,335 vias across the full layout.",
     "width": 1438,
-    "height": 990
+    "height": 990,
+    "capture_sha256": "e4228a39840aa50ee8c6c21f7e51d446a4d3a7a73ad9def7bb4c3f936b86f5c4"
   },
   "manual-pd-19-post-route-setup": {
     "file": "images/manual-pd/19-post-route-setup.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/19-post-route-setup.png",
     "label": "Post-route critical setup timing path.",
     "group": "v0.1.0 manual PD",
-    "description": "Displayed setup path; worst timing is sourced from the route reports.",
+    "description": "Selected path +0.446 ns · design worst +0.45 ns (extracted RC).",
     "width": 1920,
-    "height": 966
+    "height": 966,
+    "capture_sha256": "1562284cf8efbbba7ee0f99e76349be19d131550ac09c65b0b192d6cfed42be4",
+    "displayed_slack_ns": 0.446
   },
   "manual-pd-20-post-route-hold": {
     "file": "images/manual-pd/20-post-route-hold.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/20-post-route-hold.png",
     "label": "Post-route critical hold timing path.",
     "group": "v0.1.0 manual PD",
-    "description": "Displayed hold path; worst timing is sourced from the route reports.",
+    "description": "Selected path +0.091 ns · design worst +0.09 ns (extracted RC).",
     "width": 1920,
-    "height": 966
+    "height": 966,
+    "capture_sha256": "deedfc69e13991c59c6fa25535db7e302f88020bb18d05a8a7a249fd3f2a375f",
+    "displayed_slack_ns": 0.091
   },
   "manual-pd-21-post-route-clock-ff": {
     "file": "images/manual-pd/21-post-route-clock-ff.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/21-post-route-clock-ff.png",
-    "label": "Post-route propagated clock tree \u2014 FF corner.",
+    "label": "Post-route propagated clock tree — FF corner.",
     "group": "v0.1.0 manual PD",
-    "description": "Routed clock tree viewed at the FF corner.",
+    "description": "Propagated clock at the FF corner after RC extraction.",
     "width": 1920,
-    "height": 966
+    "height": 966,
+    "capture_sha256": "5c5b3d005ffbc8770b2151dbc0f99aa0c16926ada1226adf5af1978e80246148"
   },
   "manual-pd-22-post-route-power-density": {
     "file": "images/manual-pd/22-post-route-power-density.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/22-post-route-power-density.png",
     "label": "Post-route spatial power density heatmap.",
     "group": "v0.1.0 manual PD",
-    "description": "Qualitative distribution; the image has no numeric legend.",
+    "description": "Qualitative density map · TT total 1.28 mW at default activity.",
     "width": 1439,
-    "height": 975
+    "height": 975,
+    "capture_sha256": "580702f8e45f1d3ed45d442d2c7cf0d595cbfd3f4b8927351ebc64814c615c36"
   },
   "02_pipeline_execution": {
     "file": "images/frontend/v0.1.0/02-pipeline-execution.png",
@@ -638,72 +662,72 @@
   "post-layout-reset": {
     "file": "images/post-layout/post_layout_reset.png",
     "source": "pd/build/post_layout/post_layout_reset.vcd",
-    "label": "Post-layout GLS \u2014 reset",
+    "label": "Post-layout GLS — reset",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-reset-zero-42 (0.0-175.0 ns, 1ps).",
+    "description": "Functional GLS · hs-reset-zero-42 · 0–175 ns. Full test: PASS, 12 cycles, 4 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-alu": {
     "file": "images/post-layout/post_layout_alu.png",
     "source": "pd/build/post_layout/post_layout_alu.vcd",
-    "label": "Post-layout GLS \u2014 alu",
+    "label": "Post-layout GLS — alu",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-alu-zero-1 (0.0-300.0 ns, 1ps).",
+    "description": "Functional GLS · hs-alu-zero-1 · 0–300 ns. Full test: PASS, 1025 cycles, 1024 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-memory": {
     "file": "images/post-layout/post_layout_memory.png",
     "source": "pd/build/post_layout/post_layout_memory.vcd",
-    "label": "Post-layout GLS \u2014 memory",
+    "label": "Post-layout GLS — memory",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-boundary-zero-1 (0.0-181.0 ns, 1ps).",
+    "description": "Functional GLS · hs-boundary-zero-1 · 0–181 ns. Full test: PASS, 17 cycles, 10 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-branch": {
     "file": "images/post-layout/post_layout_branch.png",
     "source": "pd/build/post_layout/post_layout_branch.vcd",
-    "label": "Post-layout GLS \u2014 branch",
+    "label": "Post-layout GLS — branch",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-directed-zero-42 (0.0-261.0 ns, 1ps).",
+    "description": "Functional GLS · hs-directed-zero-42 · 0–261 ns. Full test: PASS, 25 cycles, 20 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-pipeline": {
     "file": "images/post-layout/post_layout_pipeline.png",
     "source": "pd/build/post_layout/post_layout_pipeline.vcd",
-    "label": "Post-layout GLS \u2014 pipeline",
+    "label": "Post-layout GLS — pipeline",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-mixed-zero-1 (0.0-300.0 ns, 1ps).",
+    "description": "Functional GLS · hs-mixed-zero-1 · 0–300 ns. Full test: PASS, 1396 cycles, 1000 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-hazard": {
     "file": "images/post-layout/post_layout_hazard.png",
     "source": "pd/build/post_layout/post_layout_hazard.vcd",
-    "label": "Post-layout GLS \u2014 hazard",
+    "label": "Post-layout GLS — hazard",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-hazards-zero-42 (0.0-191.0 ns, 1ps).",
+    "description": "Functional GLS · hs-hazards-zero-42 · 0–191 ns. Full test: PASS, 18 cycles, 11 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-stall": {
     "file": "images/post-layout/post_layout_stall.png",
     "source": "pd/build/post_layout/post_layout_stall.vcd",
-    "label": "Post-layout GLS \u2014 stall",
+    "label": "Post-layout GLS — stall",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-smoke-long-1 (0.0-800.0 ns, 1ps).",
+    "description": "Functional GLS · hs-smoke-long-1 · 0–800 ns. Full test: PASS, 3530 cycles, 70 retired.",
     "width": 1332,
     "height": 819
   },
   "post-layout-regression": {
     "file": "images/post-layout/post_layout_regression.png",
     "source": "pd/build/post_layout/post_layout_regression.vcd",
-    "label": "Post-layout GLS \u2014 regression",
+    "label": "Post-layout GLS — regression",
     "group": "post-layout functional GLS",
-    "description": "Functional gate-level simulation (no SDF timing); hs-smoke-zero-1 (0.0-300.0 ns, 1ps).",
+    "description": "Functional GLS · hs-smoke-zero-1 · 0–300 ns. Full test: PASS, 120 cycles, 70 retired.",
     "width": 1332,
     "height": 819
   }
