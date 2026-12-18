@@ -1,0 +1,174 @@
+{
+  "capture_tool": "GTKWave v3.3.116 + xwd + Pillow",
+  "stage": "Functional gate-level simulation (no SDF timing)",
+  "images": [
+    {
+      "file": "images/post_layout_reset.png",
+      "label": "reset",
+      "case_id": "hs-reset-zero-42",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_reset.vcd",
+      "gtkw": "post_layout_reset.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        175000
+      ],
+      "window_ns": [
+        0.0,
+        175.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "b8b9d16667cae755fa8c454ab29c0a07f9e82ff906b58e249ef15928c5e8f939"
+    },
+    {
+      "file": "images/post_layout_alu.png",
+      "label": "alu",
+      "case_id": "hs-alu-zero-1",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_alu.vcd",
+      "gtkw": "post_layout_alu.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        300000
+      ],
+      "window_ns": [
+        0.0,
+        300.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "f7bcdd7fa794726dab4f42433b55d223de9b0c1b943bae8565ab29886394cc42"
+    },
+    {
+      "file": "images/post_layout_memory.png",
+      "label": "memory",
+      "case_id": "hs-boundary-zero-1",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_memory.vcd",
+      "gtkw": "post_layout_memory.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        181000
+      ],
+      "window_ns": [
+        0.0,
+        181.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "fb247f27739a8fef5a6b2fffe6bb50cc5d02a204788be25d984d578db6569e54"
+    },
+    {
+      "file": "images/post_layout_branch.png",
+      "label": "branch",
+      "case_id": "hs-directed-zero-42",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_branch.vcd",
+      "gtkw": "post_layout_branch.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        261000
+      ],
+      "window_ns": [
+        0.0,
+        261.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "0abda5b842b448b0844d3aab31abab94aac626e2b9ff71a119e30e7b09fb389d"
+    },
+    {
+      "file": "images/post_layout_pipeline.png",
+      "label": "pipeline",
+      "case_id": "hs-mixed-zero-1",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_pipeline.vcd",
+      "gtkw": "post_layout_pipeline.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        300000
+      ],
+      "window_ns": [
+        0.0,
+        300.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "4ca84016936c7d8055ca99e86ddcfce646ec210992e210374f399e3be9d80f7a"
+    },
+    {
+      "file": "images/post_layout_hazard.png",
+      "label": "hazard",
+      "case_id": "hs-hazards-zero-42",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_hazard.vcd",
+      "gtkw": "post_layout_hazard.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        191000
+      ],
+      "window_ns": [
+        0.0,
+        191.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "2e5900bc8ce249eb6f68b0a346890f73e777343f57d922458c5948284dee3138"
+    },
+    {
+      "file": "images/post_layout_stall.png",
+      "label": "stall",
+      "case_id": "hs-smoke-long-1",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_stall.vcd",
+      "gtkw": "post_layout_stall.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        800000
+      ],
+      "window_ns": [
+        0.0,
+        800.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "140155b918dc5a8a37ab358b46d9ca67074d9746b2c9effa005a0efd30babf38"
+    },
+    {
+      "file": "images/post_layout_regression.png",
+      "label": "regression",
+      "case_id": "hs-smoke-zero-1",
+      "stage": "Functional gate-level simulation (no SDF timing)",
+      "vcd": "post_layout_regression.vcd",
+      "gtkw": "post_layout_regression.gtkw",
+      "time_unit": "1ps",
+      "window_ps": [
+        0,
+        300000
+      ],
+      "window_ns": [
+        0.0,
+        300.0
+      ],
+      "width": 1332,
+      "height": 819,
+      "capture_method": "GTKWave v3.3.116 live X11 capture via xwd",
+      "sha256": "ceccf3a5f425586d163453945df9bfbc7f686d15f7ef02bc6911de699543bab5"
+    }
+  ]
+}

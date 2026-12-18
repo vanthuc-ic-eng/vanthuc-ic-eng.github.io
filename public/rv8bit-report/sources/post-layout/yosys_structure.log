@@ -1,0 +1,87 @@
+COMMAND: yosys -Q -T -p read_liberty -lib /home/nguyen-van-thuc/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; read_verilog /workspace/projects/RV8bit/pd/build/post_layout/post_route.v; hierarchy -check -top riscv_mini; check -assert; stat
+
+-- Running command `read_liberty -lib /home/nguyen-van-thuc/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; read_verilog /workspace/projects/RV8bit/pd/build/post_layout/post_route.v; hierarchy -check -top riscv_mini; check -assert; stat' --
+
+1. Executing Liberty frontend: /home/nguyen-van-thuc/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/projects/RV8bit/pd/build/post_layout/post_route.v
+Parsing Verilog input from `/workspace/projects/RV8bit/pd/build/post_layout/post_route.v' to AST representation.
+Generating RTLIL representation for module `\riscv_mini'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \riscv_mini
+
+3.2. Analyzing design hierarchy..
+Top module:  \riscv_mini
+Removed 0 unused modules.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module riscv_mini...
+Found and reported 0 problems.
+
+5. Printing statistics.
+
+=== riscv_mini ===
+
+   Number of wires:                609
+   Number of wire bits:            652
+   Number of public wires:         609
+   Number of public wire bits:     652
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                624
+     sky130_fd_sc_hd__a211o_2        2
+     sky130_fd_sc_hd__a211oi_2       3
+     sky130_fd_sc_hd__a21bo_2        2
+     sky130_fd_sc_hd__a21boi_2       1
+     sky130_fd_sc_hd__a21o_2         8
+     sky130_fd_sc_hd__a21oi_2        6
+     sky130_fd_sc_hd__a221o_2        1
+     sky130_fd_sc_hd__a22o_2        16
+     sky130_fd_sc_hd__a22oi_2       66
+     sky130_fd_sc_hd__a2bb2o_2       1
+     sky130_fd_sc_hd__a311o_2        2
+     sky130_fd_sc_hd__a31o_2        11
+     sky130_fd_sc_hd__a31oi_2        1
+     sky130_fd_sc_hd__a32o_2         5
+     sky130_fd_sc_hd__and2_2        28
+     sky130_fd_sc_hd__and2_4         8
+     sky130_fd_sc_hd__and2b_2        3
+     sky130_fd_sc_hd__and3_2        10
+     sky130_fd_sc_hd__and3b_2       13
+     sky130_fd_sc_hd__and4_2         1
+     sky130_fd_sc_hd__buf_2         32
+     sky130_fd_sc_hd__buf_4          2
+     sky130_fd_sc_hd__clkbuf_16      9
+     sky130_fd_sc_hd__dfrtp_2       73
+     sky130_fd_sc_hd__dfxtp_2       38
+     sky130_fd_sc_hd__inv_2         21
+     sky130_fd_sc_hd__mux2_1        97
+     sky130_fd_sc_hd__nand2_2       22
+     sky130_fd_sc_hd__nand3b_2       1
+     sky130_fd_sc_hd__nand4_2       17
+     sky130_fd_sc_hd__nor2_2        34
+     sky130_fd_sc_hd__nor3_2         3
+     sky130_fd_sc_hd__o2111a_2       2
+     sky130_fd_sc_hd__o211a_2        5
+     sky130_fd_sc_hd__o211ai_2       1
+     sky130_fd_sc_hd__o21a_2        15
+     sky130_fd_sc_hd__o21ai_2        3
+     sky130_fd_sc_hd__o21ba_2        5
+     sky130_fd_sc_hd__o221a_2        2
+     sky130_fd_sc_hd__o22a_2         4
+     sky130_fd_sc_hd__o2bb2a_2       2
+     sky130_fd_sc_hd__o31a_2         1
+     sky130_fd_sc_hd__o31ai_2        1
+     sky130_fd_sc_hd__o32a_2         5
+     sky130_fd_sc_hd__or2_2         14
+     sky130_fd_sc_hd__or3_2          2
+     sky130_fd_sc_hd__or3b_2         1
+     sky130_fd_sc_hd__xnor2_2       16
+     sky130_fd_sc_hd__xor2_2         8
+

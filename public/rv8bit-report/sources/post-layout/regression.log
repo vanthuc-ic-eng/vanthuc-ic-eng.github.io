@@ -1,0 +1,247 @@
+=== hs-alu-long-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-alu-long-1.vec
+PASS replay cycles=32769 retired=1024
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 327701000 (1ps)
+
+
+=== hs-alu-one-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-alu-one-1.vec
+PASS replay cycles=2049 retired=1024
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 20501000 (1ps)
+
+
+=== hs-alu-random-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-alu-random-1.vec
+PASS replay cycles=5074 retired=1024
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 50751000 (1ps)
+
+
+=== hs-alu-zero-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-alu-zero-1.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_alu.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_alu.vcd opened for output.
+PASS replay cycles=1025 retired=1024
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 10261000 (1ps)
+
+
+=== hs-boundary-long-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-boundary-long-1.vec
+PASS replay cycles=451 retired=10
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 4521000 (1ps)
+
+
+=== hs-boundary-one-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-boundary-one-1.vec
+PASS replay cycles=31 retired=10
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 321000 (1ps)
+
+
+=== hs-boundary-random-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-boundary-random-1.vec
+PASS replay cycles=68 retired=10
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 691000 (1ps)
+
+
+=== hs-boundary-zero-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-boundary-zero-1.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_memory.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_memory.vcd opened for output.
+PASS replay cycles=17 retired=10
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 181000 (1ps)
+
+
+=== hs-directed-long-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-directed-long-42.vec
+PASS replay cycles=707 retired=20
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 7081000 (1ps)
+
+
+=== hs-directed-one-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-directed-one-42.vec
+PASS replay cycles=47 retired=20
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 481000 (1ps)
+
+
+=== hs-directed-random-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-directed-random-42.vec
+PASS replay cycles=112 retired=20
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 1131000 (1ps)
+
+
+=== hs-directed-zero-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-directed-zero-42.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_branch.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_branch.vcd opened for output.
+PASS replay cycles=25 retired=20
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 261000 (1ps)
+
+
+=== hs-hazards-long-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-hazards-long-42.vec
+PASS replay cycles=483 retired=11
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 4841000 (1ps)
+
+
+=== hs-hazards-one-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-hazards-one-42.vec
+PASS replay cycles=33 retired=11
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 341000 (1ps)
+
+
+=== hs-hazards-random-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-hazards-random-42.vec
+PASS replay cycles=76 retired=11
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 771000 (1ps)
+
+
+=== hs-hazards-zero-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-hazards-zero-42.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_hazard.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_hazard.vcd opened for output.
+PASS replay cycles=18 retired=11
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 191000 (1ps)
+
+
+=== hs-mixed-long-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-long-1.vec
+PASS replay cycles=39526 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 395271000 (1ps)
+
+
+=== hs-mixed-long-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-long-42.vec
+PASS replay cycles=38982 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 389831000 (1ps)
+
+
+=== hs-mixed-long-72953 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-long-72953.vec
+PASS replay cycles=39795 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 397961000 (1ps)
+
+
+=== hs-mixed-one-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-one-1.vec
+PASS replay cycles=2626 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 26271000 (1ps)
+
+
+=== hs-mixed-one-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-one-42.vec
+PASS replay cycles=2532 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 25331000 (1ps)
+
+
+=== hs-mixed-one-72953 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-one-72953.vec
+PASS replay cycles=2625 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 26261000 (1ps)
+
+
+=== hs-mixed-random-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-random-1.vec
+PASS replay cycles=6238 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 62391000 (1ps)
+
+
+=== hs-mixed-random-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-random-42.vec
+PASS replay cycles=6095 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 60961000 (1ps)
+
+
+=== hs-mixed-random-72953 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-random-72953.vec
+PASS replay cycles=6393 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 63941000 (1ps)
+
+
+=== hs-mixed-zero-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-zero-1.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_pipeline.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_pipeline.vcd opened for output.
+PASS replay cycles=1396 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 13971000 (1ps)
+
+
+=== hs-mixed-zero-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-zero-42.vec
+PASS replay cycles=1317 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 13181000 (1ps)
+
+
+=== hs-mixed-zero-72953 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-mixed-zero-72953.vec
+PASS replay cycles=1386 retired=1000
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 13871000 (1ps)
+
+
+=== hs-offsets-long-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-offsets-long-42.vec
+PASS replay cycles=12352 retired=256
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 124224000 (1ps)
+
+
+=== hs-offsets-one-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-offsets-one-42.vec
+PASS replay cycles=832 retired=256
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 9024000 (1ps)
+
+
+=== hs-offsets-random-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-offsets-random-42.vec
+PASS replay cycles=1936 retired=256
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 20064000 (1ps)
+
+
+=== hs-offsets-zero-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-offsets-zero-42.vec
+PASS replay cycles=448 retired=256
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 5184000 (1ps)
+
+
+=== hs-reset-long-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-reset-long-42.vec
+PASS replay cycles=260 retired=4
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 2655000 (1ps)
+
+
+=== hs-reset-one-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-reset-one-42.vec
+PASS replay cycles=20 retired=4
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 255000 (1ps)
+
+
+=== hs-reset-random-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-reset-random-42.vec
+PASS replay cycles=48 retired=4
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 535000 (1ps)
+
+
+=== hs-reset-zero-42 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-reset-zero-42.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_reset.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_reset.vcd opened for output.
+PASS replay cycles=12 retired=4
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 175000 (1ps)
+
+
+=== hs-smoke-long-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-smoke-long-1.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_stall.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_stall.vcd opened for output.
+PASS replay cycles=3530 retired=70
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 35311000 (1ps)
+
+
+=== hs-smoke-one-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-smoke-one-1.vec
+PASS replay cycles=230 retired=70
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 2311000 (1ps)
+
+
+=== hs-smoke-random-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-smoke-random-1.vec
+PASS replay cycles=596 retired=70
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 5971000 (1ps)
+
+
+=== hs-smoke-zero-1 ===
+COMMAND: vvp /workspace/projects/RV8bit/pd/build/post_layout/gls.vvp +vectors=/workspace/projects/RV8bit/pd/build/post_layout/rtl_cases/hs-smoke-zero-1.vec +vcd=/workspace/projects/RV8bit/pd/build/post_layout/post_layout_regression.vcd
+VCD info: dumpfile /workspace/projects/RV8bit/pd/build/post_layout/post_layout_regression.vcd opened for output.
+PASS replay cycles=120 retired=70
+/workspace/projects/RV8bit/pd/post_layout/gate_replay.sv:65: $finish called at 1211000 (1ps)
+

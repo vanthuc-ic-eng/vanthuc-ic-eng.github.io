@@ -1,0 +1,16 @@
+Top: riscv_mini
+Port map identical to frozen: True
+Frozen cells: 615
+Post-route functional cells: 624
+Post-route PG cells: 938
+Sequential cells: 111
+Combinational cells: 504
+Clock buffers: 9
+Physical-only cells removed from functional: 314 (decap=94, tap=220)
+Non-SKY130 module references: []
+Missing simulation models: []
+Duplicate instance names: False
+Clock connectivity (all 111/111 FF CLK on CTS leaf nets): True
+Reset connectivity (all 73/73 dfrtp RESET_B connected): True
+PG pins connected to VPWR/VGND: True
+Status: PASS

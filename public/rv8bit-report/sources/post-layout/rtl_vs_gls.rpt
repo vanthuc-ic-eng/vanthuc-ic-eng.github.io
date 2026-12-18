@@ -1,0 +1,3 @@
+RTL scoreboard and post-route differential replay: PASS; 40/40 cases.
+Each GLS cycle compares memory request valid, address, write enable, write data, retire event, and the full 64-bit register file against the same seeded RTL run. Reset cancellation and register reset state are checked. GLS retired counts are counted directly inside gate_replay.sv from the preserved controller state and memory handshake (17,580 total retired instructions matched RTL).
+Fetch addresses and instruction responses establish control-flow ordering. There is no separate retirement PC tag in the production top-level interface; the RTL reference checks its own retirement tag.

@@ -1,0 +1,1 @@
+Frozen synthesis 615; routed functional 624; change +9 clock buffers (sky130_fd_sc_hd__clkbuf_16 from CTS). PG netlist adds 314 physical-only cells (94 decap_3 + 220 tapvpwrvgnd_1). DRT and RCX functional netlist SHA256 match.

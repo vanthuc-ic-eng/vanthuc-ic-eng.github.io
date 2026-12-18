@@ -1,0 +1,1 @@
+Formal-only normalization: replaced 9 sky130_fd_sc_hd__clkbuf_16 instances with Boolean identity on the clock tree. SKY130 TT Liberty specifies X=(A). The simulation and published post_route.v are untouched. Physical clock delay is outside functional equivalence.

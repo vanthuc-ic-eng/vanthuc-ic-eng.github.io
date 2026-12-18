@@ -65,7 +65,7 @@
   "baseline-setup": {
     "file": "images/baseline-setup.webp",
     "source": "Screenshot from 2026-12-15 12-59-35.png",
-    "label": "Original setup-path report — part 1",
+    "label": "Original setup-path report \u2014 part 1",
     "group": "Original baseline",
     "description": "OpenSTA path evidence; consult source report for exact full path.",
     "width": 643,
@@ -74,7 +74,7 @@
   "baseline-setup2": {
     "file": "images/baseline-setup2.webp",
     "source": "Screenshot from 2026-12-15 12-59-43.png",
-    "label": "Original setup-path report — continuation",
+    "label": "Original setup-path report \u2014 continuation",
     "group": "Original baseline",
     "description": "Continuation of original setup-path screenshot.",
     "width": 643,
@@ -254,7 +254,7 @@
   "sdf-detail": {
     "file": "images/sdf-detail.webp",
     "source": "Screenshot from 2026-12-15 14-04-29.webp",
-    "label": "Post-layout SDF waveform — detail",
+    "label": "Post-layout SDF waveform \u2014 detail",
     "group": "Verification",
     "description": "Eight core-interface signals, close view of memory transactions.",
     "width": 1920,
@@ -263,7 +263,7 @@
   "sdf-overview": {
     "file": "images/sdf-overview.webp",
     "source": "Screenshot from 2026-12-15 14-04-06.webp",
-    "label": "Post-layout SDF waveform — sequence",
+    "label": "Post-layout SDF waveform \u2014 sequence",
     "group": "Verification",
     "description": "Longer time window showing repeated memory transactions.",
     "width": 1920,
@@ -307,7 +307,7 @@
   },
   "selected-controller": {
     "file": "images/rv8bit-v027-pipeline-controller.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf — page 2",
+    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 2",
     "label": "v0.2.7 Pipeline controller",
     "group": "Selected architecture",
     "description": "Opcode, immediate and ALU decoders; operand and write-back selection; two-bit state register and phase/commit logic.",
@@ -318,7 +318,7 @@
   },
   "selected-moore": {
     "file": "images/rv8bit-v027-moore-fsm.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf — page 1",
+    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 1",
     "label": "v0.2.7 Expanded Moore state diagram",
     "group": "Selected architecture",
     "description": "Instruction-class and branch-result expansion of the pipeline phases. Only valid_q and mem_pending_q are stored by the controller; the additional nodes are not additional hardware state bits or cycles.",
@@ -329,7 +329,7 @@
   },
   "selected-rtl-fsm": {
     "file": "images/rv8bit-v027-rtl-state-transitions.webp",
-    "source": "RV8bit-v0.2.7-Control(1).pdf — page 3",
+    "source": "RV8bit-v0.2.7-Control(1).pdf \u2014 page 3",
     "label": "v0.2.7 RTL state transitions and control at the rising edge",
     "group": "Selected architecture",
     "description": "Three reachable phases: 00 fill/bubble, 10 execute and 11 memory. State 01 is unreachable. A redirect invalidates the captured sequential instruction.",
@@ -404,7 +404,7 @@
   "manual-pd-01-floorplan-rows": {
     "file": "images/manual-pd/01-floorplan-rows.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/01-floorplan-rows.png",
-    "label": "Floorplan — Die, core and standard-cell rows.",
+    "label": "Floorplan \u2014 Die, core and standard-cell rows.",
     "group": "v0.1.0 manual PD",
     "description": "Die and core before logic placement.",
     "width": 1432,
@@ -431,7 +431,7 @@
   "manual-pd-04-pdn": {
     "file": "images/manual-pd/04-pdn.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/04-pdn.png",
-    "label": "Power distribution network — Metal rails and straps.",
+    "label": "Power distribution network \u2014 Metal rails and straps.",
     "group": "v0.1.0 manual PD",
     "description": "met1 rails, met4 vertical straps and met5 horizontal straps.",
     "width": 1432,
@@ -512,7 +512,7 @@
   "manual-pd-13-routing-met1": {
     "file": "images/manual-pd/13-routing-met1.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/13-routing-met1.png",
-    "label": "Detailed routing — Metal 1.",
+    "label": "Detailed routing \u2014 Metal 1.",
     "group": "v0.1.0 manual PD",
     "description": "Routed geometry on met1.",
     "width": 1438,
@@ -521,7 +521,7 @@
   "manual-pd-14-routing-met2": {
     "file": "images/manual-pd/14-routing-met2.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/14-routing-met2.png",
-    "label": "Detailed routing — Metal 2.",
+    "label": "Detailed routing \u2014 Metal 2.",
     "group": "v0.1.0 manual PD",
     "description": "Routed geometry on met2.",
     "width": 1438,
@@ -530,7 +530,7 @@
   "manual-pd-15-routing-met3": {
     "file": "images/manual-pd/15-routing-met3.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/15-routing-met3.png",
-    "label": "Detailed routing — Metal 3.",
+    "label": "Detailed routing \u2014 Metal 3.",
     "group": "v0.1.0 manual PD",
     "description": "Routed geometry on met3.",
     "width": 1438,
@@ -539,7 +539,7 @@
   "manual-pd-16-routing-met4": {
     "file": "images/manual-pd/16-routing-met4.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/16-routing-met4.png",
-    "label": "Detailed routing — Metal 4.",
+    "label": "Detailed routing \u2014 Metal 4.",
     "group": "v0.1.0 manual PD",
     "description": "Routed geometry on met4.",
     "width": 1438,
@@ -548,7 +548,7 @@
   "manual-pd-17-routing-met5": {
     "file": "images/manual-pd/17-routing-met5.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/17-routing-met5.png",
-    "label": "Detailed routing — Metal 5.",
+    "label": "Detailed routing \u2014 Metal 5.",
     "group": "v0.1.0 manual PD",
     "description": "Routed geometry on met5.",
     "width": 1438,
@@ -584,7 +584,7 @@
   "manual-pd-21-post-route-clock-ff": {
     "file": "images/manual-pd/21-post-route-clock-ff.png",
     "source": "RV8bit_WEB_IMAGES/images/manual-pd/21-post-route-clock-ff.png",
-    "label": "Post-route propagated clock tree — FF corner.",
+    "label": "Post-route propagated clock tree \u2014 FF corner.",
     "group": "v0.1.0 manual PD",
     "description": "Routed clock tree viewed at the FF corner.",
     "width": 1920,
@@ -625,5 +625,86 @@
     "description": "Branch, jump and redirect activity. GTKWave view of pipeline_branch.vcd",
     "width": 1920,
     "height": 521
+  },
+  "post-layout-hero-3d-rcx": {
+    "file": "images/post-layout/hero-3d-rcx.png",
+    "source": "pd/build/post_layout/riscv_mini_rcx.gds (from rcx.odb)",
+    "label": "3D view of the routed core (rcx.odb)",
+    "group": "post-layout",
+    "description": "3D isometric SKY130A stack render (met1-met5 + vias, 1.65x Z) from current rcx.odb.",
+    "width": 1600,
+    "height": 1020
+  },
+  "post-layout-reset": {
+    "file": "images/post-layout/post_layout_reset.png",
+    "source": "pd/build/post_layout/post_layout_reset.vcd",
+    "label": "Post-layout GLS \u2014 reset",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-reset-zero-42 (0.0-175.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-alu": {
+    "file": "images/post-layout/post_layout_alu.png",
+    "source": "pd/build/post_layout/post_layout_alu.vcd",
+    "label": "Post-layout GLS \u2014 alu",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-alu-zero-1 (0.0-300.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-memory": {
+    "file": "images/post-layout/post_layout_memory.png",
+    "source": "pd/build/post_layout/post_layout_memory.vcd",
+    "label": "Post-layout GLS \u2014 memory",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-boundary-zero-1 (0.0-181.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-branch": {
+    "file": "images/post-layout/post_layout_branch.png",
+    "source": "pd/build/post_layout/post_layout_branch.vcd",
+    "label": "Post-layout GLS \u2014 branch",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-directed-zero-42 (0.0-261.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-pipeline": {
+    "file": "images/post-layout/post_layout_pipeline.png",
+    "source": "pd/build/post_layout/post_layout_pipeline.vcd",
+    "label": "Post-layout GLS \u2014 pipeline",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-mixed-zero-1 (0.0-300.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-hazard": {
+    "file": "images/post-layout/post_layout_hazard.png",
+    "source": "pd/build/post_layout/post_layout_hazard.vcd",
+    "label": "Post-layout GLS \u2014 hazard",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-hazards-zero-42 (0.0-191.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-stall": {
+    "file": "images/post-layout/post_layout_stall.png",
+    "source": "pd/build/post_layout/post_layout_stall.vcd",
+    "label": "Post-layout GLS \u2014 stall",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-smoke-long-1 (0.0-800.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
+  },
+  "post-layout-regression": {
+    "file": "images/post-layout/post_layout_regression.png",
+    "source": "pd/build/post_layout/post_layout_regression.vcd",
+    "label": "Post-layout GLS \u2014 regression",
+    "group": "post-layout functional GLS",
+    "description": "Functional gate-level simulation (no SDF timing); hs-smoke-zero-1 (0.0-300.0 ns, 1ps).",
+    "width": 1332,
+    "height": 819
   }
 }

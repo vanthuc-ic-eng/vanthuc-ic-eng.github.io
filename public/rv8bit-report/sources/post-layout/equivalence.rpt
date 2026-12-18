@@ -1,0 +1,7 @@
+status: PASS
+exit_code: 0
+proven_partitions: 615
+failed_partitions: 0
+method: EQY SAT depth 12 with temporal induction
+scope: frozen mapped synthesis versus routed netlist; CTS buffers normalized by Liberty X=(A)
+PASS requires all partitions proved; this does not prove RTL-to-synthesis equivalence.

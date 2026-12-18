@@ -1,0 +1,6 @@
+Post-route functional GLS: PASS
+Frozen mapped vs routed EQY: PASS
+Architectural differential (retire, RF state, memory, fetch): PASS
+Direct retirement PC tag: UNAVAILABLE in production netlist; fetch PC sequence checked.
+RTL-to-frozen full equivalence: BLOCKED per existing frontend acceptance.
+SDF timing simulation: NOT RUN. Physical signoff: NOT CLAIMED.
